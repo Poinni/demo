@@ -366,7 +366,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </a>
           </div>
           <div class="shrink-0 flex justify-end py-gutter-xs pr-gutter-sm">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3YKu9NU1SBEPpR0KnObvAjOSVS0DGv-xLP2Ir0igifJm6S9V4mSfmEgVrO_btUrwlU9it3GVJvsVDSX_NCXJ4ocqbjwmYmHQyco1NmDs7iu25rdn1d3ICDFfPnH_uQmdKIwg5uKrCu9eAEGgyrVrjpcQ_X9RZ_mI0ifn-WzyT3c1s2tjEDrUaWQTSWyPMF9P6nm-afVnJudRU6ombL9VN6TWKo1QtB9P2EUyUqqojiDRKrjhZegUML_I" alt="টিআইএন সনদ ও জাতীয় সংসদ ভবন অলংকরণ" class="w-72 lg:w-80 h-auto opacity-95 mix-blend-multiply pointer-events-none select-none">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAycnXJbmGrCmlMRgbW4TszDnRNFmN6LYq4Z_y3rXVahEzEKnpB7eU9DypnbToiHlT9TScO8e8Vn0pnbGGT3i-MHC5mmuEAcKnsitBrsrAtMhlDE6teQaS21iKPQMzdeO__jqcASi--Q5KV4Jrs_k74bjOWa0RI7FIt5ix-iRVqDSbCYkmPKtgrkN7HlsW94pLF1zmzNLymbZJdP1tY3pDlUDP75m05Jg2o-ZJxaAOqdYfa9CD20ztVsPU" alt="টিআইএন সনদ ও জাতীয় সংসদ ভবন অলংকরণ" class="w-72 lg:w-80 h-auto opacity-95 mix-blend-multiply pointer-events-none select-none">
           </div>
         </div>
 
@@ -490,20 +490,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </span>
           </a>
 
-          <!-- 6. BIN Verification -->
-          <a href="#bin-lookup" class="group py-gutter-md pl-gutter-md border-l-2 border-primary/35 hover:border-primary hover:bg-surface-container-low/40 flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-            <div class="flex flex-col gap-gutter-xs min-w-0">
-              <span class="font-label text-label-sm text-primary font-medium">BIN Verification</span>
-              <h3 class="font-title text-title-lg text-on-surface group-hover:text-primary transition-colors">বিআইএন যাচাই (১৩-ডিজিট BIN)</h3>
-              <p class="font-body text-body-sm text-on-surface-variant">ব্যবসা প্রতিষ্ঠানের ১৩-ডিজিট বা ৯-ডিজিট ভ্যাট নিবন্ধন নম্বর (BIN/eBIN) তাৎক্ষণিক যাচাই।</p>
-            </div>
-            <span class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary font-semibold shrink-0">
-              <span>বিআইএন যাচাই করুন</span>
-              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-            </span>
-          </a>
-
-          <!-- 7. Import & Export Services -->
+          <!-- 6. Import & Export Services -->
           <a href="#customs" class="group py-gutter-md pl-gutter-md border-l-2 border-primary/35 hover:border-primary hover:bg-surface-container-low/40 flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
             <div class="flex flex-col gap-gutter-xs min-w-0">
               <span class="font-label text-label-sm text-primary font-medium">Import &amp; Export</span>
@@ -564,89 +551,56 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- SECTION 04: AUDIENCE-BASED NAVIGATION -->
-    <section class="py-section-md bg-surface border-b border-outline-variant">
-      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl">
-        <div class="mb-gutter-xl">
-          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">আপনার প্রযোজ্য সেবা বেছে নিন</h2>
-          <p class="font-body text-body-md text-on-surface-variant">আপনি কোন শ্রেণির করদাতা বা সেবাগ্রহীতা তা নির্বাচন করে সরাসরি প্রয়োজনীয় নির্দেশিকা ও পোর্টালে যান।</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
-                <div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">ব্যক্তি শ্রেণির করদাতা</h3>
-                  <span class="font-label text-label-sm text-primary font-medium">Individual Taxpayer</span>
+        <!-- Compact Audience Gateway (Merged from Audience-Based Navigation) -->
+        <div id="audience-gateway" class="mt-gutter-lg pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-title text-title-lg text-on-surface">করদাতার ধরন অনুযায়ী সেবা নির্দেশিকা</h3>
+            <span class="font-body text-body-sm text-on-surface-variant">আপনার প্রযোজ্য শ্রেণি নির্বাচন করে প্রয়োজনীয় নির্দেশিকা ও পোর্টালে যান</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-title text-title-md text-on-surface">ব্যক্তি শ্রেণির করদাতা</h4>
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">person</span>
                 </div>
-                <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">person</span>
+                <p class="font-body text-body-sm text-on-surface-variant">ই-রিটার্ন ২০২৬–২৭, টিআইএন, আয়কর পরিপত্র ও বিনিয়োগ রেয়াত নির্দেশিকা।</p>
               </div>
-              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#ereturn-guide" class="hover:text-primary hover:underline">ই-রিটার্ন ২০২৬–২৭ দাখিল ও কর হিসাব</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#etin" class="hover:text-primary hover:underline">নতুন ১২-ডিজিট টিআইএন ও তথ্য হালনাগাদ</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#paripatra" class="hover:text-primary hover:underline">আয়কর পরিপত্র ও বিনিয়োগ রেয়াত নির্দেশিকা</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#psr" class="hover:text-primary hover:underline">রিটার্ন দাখিলের প্রমাণক (PSR) যাচাই</a></li>
-              </ul>
-            </div>
-            <footer class="pt-gutter-md border-t border-outline-variant">
-              <a href="#ereturn-guide" class="inline-flex items-center gap-gutter-xs min-h-[44px] font-body text-label-lg text-primary font-semibold hover:underline">
-                <span>ই-রিটার্ন নির্দেশিকা দেখুন</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              <a href="#ereturn-guide" class="inline-flex items-center gap-1 font-body text-label-md text-primary font-semibold hover:underline self-start">
+                <span>ই-রিটার্ন নির্দেশিকা</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
               </a>
-            </footer>
-          </article>
+            </div>
 
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
-                <div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">ব্যবসা ও ভ্যাট</h3>
-                  <span class="font-label text-label-sm text-primary font-medium">Business &amp; VAT</span>
+            <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-title text-title-md text-on-surface">ব্যবসা ও ভ্যাট</h4>
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">business</span>
                 </div>
-                <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">business</span>
+                <p class="font-body text-body-sm text-on-surface-variant">বিআইএন অনুসন্ধান, ইএফডিএমএস (EFDMS), উৎসে কর (e-TDS) ও ভ্যাট ক্যালকুলেটর।</p>
               </div>
-              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#bin-lookup" class="hover:text-primary hover:underline">১৩-ডিজিট বিআইএন (BIN) অনুসন্ধান ও নিবন্ধন</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#evat" class="hover:text-primary hover:underline">মাসিক ভ্যাট রিটার্ন ও ইএফডিএমএস (EFDMS)</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#etds" class="hover:text-primary hover:underline">উৎসে কর কর্তন (e-TDS) ও চালান</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#vat-calc" class="hover:text-primary hover:underline">ভ্যাট ক্যালকুলেটর ও কমপ্লায়েন্স গাইড</a></li>
-              </ul>
-            </div>
-            <footer class="pt-gutter-md border-t border-outline-variant">
-              <a href="#evat" class="inline-flex items-center gap-gutter-xs min-h-[44px] font-body text-label-lg text-primary font-semibold hover:underline">
-                <span>ব্যবসায়িক কর ও ভ্যাট সেবা</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              <a href="#bin-lookup" class="inline-flex items-center gap-1 font-body text-label-md text-primary font-semibold hover:underline self-start">
+                <span>ব্যবসায়িক কর ও ভ্যাট</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
               </a>
-            </footer>
-          </article>
+            </div>
 
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
-                <div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">আমদানিকারক ও রপ্তানিকারক</h3>
-                  <span class="font-label text-label-sm text-primary font-medium">Importer &amp; Exporter</span>
+            <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-title text-title-md text-on-surface">আমদানিকারক ও রপ্তানিকারক</h4>
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">public</span>
                 </div>
-                <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">public</span>
+                <p class="font-body text-body-sm text-on-surface-variant">অপারেটিভ ট্যারিফ শিডিউল, বন্ড নীতি, বিমানবন্দর কাস্টমস ও ব্যাগেজ রুলস।</p>
               </div>
-              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#asycuda" class="hover:text-primary hover:underline">অ্যাসাইকুডা ওয়ার্ল্ড (ASYCUDA World)</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#bsw" class="hover:text-primary hover:underline">বাংলাদেশ সিঙ্গেল উইন্ডো (BSW)</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#tariff" class="hover:text-primary hover:underline">অপারেটিভ ট্যারিফ শিডিউল ও বন্ড নীতি</a></li>
-                <li class="flex items-baseline gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0 translate-y-[-2px]" aria-hidden="true"></span><a href="#baggage" class="hover:text-primary hover:underline">ব্যাগেজ রুলস ও বিমানবন্দর কাস্টমস</a></li>
-              </ul>
-            </div>
-            <footer class="pt-gutter-md border-t border-outline-variant">
-              <a href="#customs" class="inline-flex items-center gap-gutter-xs min-h-[44px] font-body text-label-lg text-primary font-semibold hover:underline">
-                <span>কাস্টমস ও বাণিজ্য নির্দেশিকা</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              <a href="#customs" class="inline-flex items-center gap-1 font-body text-label-md text-primary font-semibold hover:underline self-start">
+                <span>কাস্টমস নির্দেশিকা</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
               </a>
-            </footer>
-          </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -676,8 +630,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <button role="tab" id="tab-media" aria-selected="false" aria-controls="panel-media" tabindex="-1" class="min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                 সংবাদ ও মিডিয়া
               </button>
-              <button role="tab" id="tab-public" aria-selected="false" aria-controls="panel-public" tabindex="-1" class="min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <button role="tab" id="tab-public" aria-selected="false" aria-controls="panel-public" tabindex="-1" class="min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                 গুরুত্বপূর্ণ গণবিজ্ঞপ্তি
+              </button>
+              <button role="tab" id="tab-recruitment" aria-selected="false" aria-controls="panel-recruitment" tabindex="-1" class="min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                নিয়োগ ও দরপত্র
               </button>
             </div>
 
@@ -812,6 +769,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <h3 class="font-body text-body-md font-semibold text-on-surface">আয়কর পরিপত্র ২০২৬-২০২৭ এবং ২০২৩-২০২৪ করবর্ষের অডিটভুক্ত রিটার্নের তালিকা</h3>
                 </div>
                 <a href="#public-1" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md text-primary font-body text-label-md hover:underline shrink-0">
+                  <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
+                  <span>PDF দেখুন</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Panel 5: Recruitment & Tenders -->
+            <div role="tabpanel" id="panel-recruitment" aria-labelledby="tab-recruitment" tabindex="0" hidden class="divide-y divide-outline-variant">
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container-low transition-colors">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs bg-primary-container text-on-primary-container rounded-sm font-body text-label-sm">নিয়োগ বিজ্ঞপ্তি</span>
+                    <time class="font-mono text-label-sm text-on-surface-variant tabular-nums">20-12-2026</time>
+                  </div>
+                  <h3 class="font-body text-body-md font-semibold text-on-surface">জাতীয় রাজস্ব বোর্ড ও অধীনস্থ কর, ভ্যাট ও কাস্টমস দপ্তরের নিয়োগ বিজ্ঞপ্তি ও ফলাফল</h3>
+                </div>
+                <a href="#recruitment" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md text-primary font-body text-label-md hover:underline shrink-0">
+                  <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
+                  <span>PDF দেখুন</span>
+                </a>
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container-low transition-colors">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs bg-primary-container text-on-primary-container rounded-sm font-body text-label-sm">দরপত্র ও সংগ্রহ</span>
+                    <time class="font-mono text-label-sm text-on-surface-variant tabular-nums">22-12-2026</time>
+                  </div>
+                  <h3 class="font-body text-body-md font-semibold text-on-surface">বার্ষিক ক্রয় পরিকল্পনা (APP) ও ই-জিপি (e-GP) দরপত্র বিজ্ঞপ্তি</h3>
+                </div>
+                <a href="#tender" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md text-primary font-body text-label-md hover:underline shrink-0">
                   <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
                   <span>PDF দেখুন</span>
                 </a>
@@ -955,6 +942,37 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </a>
             </div>
           </div>
+
+          <!-- Compact FAQ (সচরাচর জিজ্ঞাসা) -->
+          <div id="faq" class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-baseline justify-between gap-gutter-md">
+              <h3 class="font-title text-title-md text-on-surface">সচরাচর জিজ্ঞাসা (FAQ)</h3>
+              <span class="font-label text-label-sm text-on-surface-variant">করদাতা সহায়তা</span>
+            </div>
+            <div class="divide-y divide-outline-variant border-y border-outline-variant">
+              <details class="group py-gutter-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-body text-body-sm font-semibold text-on-surface hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
+                  <span>অনলাইনে ই-রিটার্ন দাখিলের জন্য কী কী প্রয়োজন?</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="pt-gutter-xs font-body text-body-sm text-on-surface-variant text-balance">১২-ডিজিট ই-টিআইএন এবং আপনার নামে নিবন্ধিত বায়োমেট্রিক মোবাইল নম্বর দিয়ে etaxnbr.gov.bd পোর্টালে নিবন্ধন করে সহজেই ই-রিটার্ন দাখিল করা যায়।</p>
+              </details>
+              <details class="group py-gutter-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-body text-body-sm font-semibold text-on-surface hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
+                  <span>১৩-ডিজিট বিআইএন (BIN) কীভাবে যাচাই করবেন?</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="pt-gutter-xs font-body text-body-sm text-on-surface-variant text-balance">পাশের বিআইএন যাচাই টুলে প্রতিষ্ঠানের ১৩-ডিজিট অথবা ৯-ডিজিট বিআইএন নম্বর লিখে তাৎক্ষণিকভাবে নিবন্ধনের মৌলিক তথ্য যাচাই করা যায়।</p>
+              </details>
+              <details class="group py-gutter-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-body text-body-sm font-semibold text-on-surface hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
+                  <span>রিটার্ন দাখিলের প্রমাণক (PSR) কোথা থেকে ডাউনলোড করা যায়?</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="pt-gutter-xs font-body text-body-sm text-on-surface-variant text-balance">ই-রিটার্ন দাখিল সম্পন্ন হওয়ার পরপরই পোর্টালের ড্যাশবোর্ড থেকে তাৎক্ষণিকভাবে সিস্টেম-জেনারেটেড PSR সনদ ও প্রাপ্তিস্বীকার ডাউনলোড করা যায়।</p>
+              </details>
+            </div>
+          </div>
         </div>
 
         <!-- 13-Digit BIN / eBIN Search Widget (Restrained 1px Panel) -->
@@ -980,12 +998,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-    <!-- SECTION 07: LAWS, FORMS & PUBLICATIONS + INFORMATION LIBRARY -->
+    <!-- SECTION 07: LAWS, FORMS, PUBLICATIONS & STATISTICS -->
     <section id="laws-forms" class="py-section-md bg-surface-container-lowest border-b border-outline-variant">
       <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl">
         <div class="mb-gutter-lg">
-          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">আইন, বিধি, ফরম ও তথ্য ভাণ্ডার</h2>
-          <p class="font-body text-body-md text-on-surface-variant">আইন, এসআরও, ফরম, বাজেট দলিল এবং এনবিআরের পূর্ণাঙ্গ তথ্য ভাণ্ডার (Information Library) সহজে খুঁজুন।</p>
+          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">আইন, বিধি, ফরম, প্রকাশনা ও পরিসংখ্যান</h2>
+          <p class="font-body text-body-md text-on-surface-variant">আইন, এসআরও, ফরম, বাজেট দলিল, তথ্য ভাণ্ডার এবং রাজস্ব পরিসংখ্যান প্রতিবেদন সহজে খুঁজুন।</p>
         </div>
 
         <!-- Category Tabs -->
@@ -995,6 +1013,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <button type="button" role="tab" aria-selected="false" aria-controls="laws-panel-forms" id="laws-tab-forms" tabindex="-1" class="laws-tab pb-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">ফরম ও ডাউনলোড</button>
           <button type="button" role="tab" aria-selected="false" aria-controls="laws-panel-budget" id="laws-tab-budget" tabindex="-1" class="laws-tab pb-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">বাজেট ও প্রকাশনা</button>
           <button type="button" role="tab" aria-selected="false" aria-controls="laws-panel-library" id="laws-tab-library" tabindex="-1" class="laws-tab pb-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">তথ্য ভাণ্ডার (Library)</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="laws-panel-stats" id="laws-tab-stats" tabindex="-1" class="laws-tab pb-gutter-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-body text-label-lg font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">গবেষণা ও পরিসংখ্যান</button>
         </div>
 
         <!-- Panel 1: Acts & Rules -->
@@ -1189,6 +1208,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="inline-flex items-baseline gap-1 font-body text-label-md text-primary font-semibold shrink-0"><span>দেখুন</span><span aria-hidden="true">→</span></span>
           </a>
         </div>
+
+        <!-- Panel 6: Research & Statistics -->
+        <div id="laws-panel-stats" role="tabpanel" aria-labelledby="laws-tab-stats" hidden class="divide-y divide-outline-variant border-b border-outline-variant">
+          <a href="#stat-1" class="group py-gutter-md flex items-baseline justify-between gap-gutter-lg hover:bg-surface-container-low/40 px-gutter-xs transition-colors">
+            <div class="flex flex-wrap items-baseline gap-gutter-sm min-w-0">
+              <span class="font-label text-label-sm text-primary font-semibold uppercase tabular-nums shrink-0">PDF · অর্থবছর ২০২৫-২৬</span>
+              <span class="font-body text-body-md text-on-surface group-hover:text-primary font-medium">২০২৫-২৬ অর্থবছরের জুন&#39;২৬ রাজস্ব পরিসংখ্যান</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-body text-label-md text-primary font-semibold shrink-0">
+              <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
+              <span>ডাউনলোড</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+          <a href="#stat-2" class="group py-gutter-md flex items-baseline justify-between gap-gutter-lg hover:bg-surface-container-low/40 px-gutter-xs transition-colors">
+            <div class="flex flex-wrap items-baseline gap-gutter-sm min-w-0">
+              <span class="font-label text-label-sm text-primary font-semibold uppercase tabular-nums shrink-0">PDF · অর্থবছর ২০২৫-২৬</span>
+              <span class="font-body text-body-md text-on-surface group-hover:text-primary font-medium">২০২৫-২৬ অর্থবছরের জুলাই&#39;২৫ প্রতিবেদন</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-body text-label-md text-primary font-semibold shrink-0">
+              <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
+              <span>ডাউনলোড</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+          <a href="#stat-3" class="group py-gutter-md flex items-baseline justify-between gap-gutter-lg hover:bg-surface-container-low/40 px-gutter-xs transition-colors">
+            <div class="flex flex-wrap items-baseline gap-gutter-sm min-w-0">
+              <span class="font-label text-label-sm text-primary font-semibold uppercase tabular-nums shrink-0">PDF · অর্থবছর ২০২৩-২৪</span>
+              <span class="font-body text-body-md text-on-surface group-hover:text-primary font-medium">২০২৩-২৪ অর্থবছরের জুন&#39;২৪ বার্ষিক পরিসংখ্যান</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-body text-label-md text-primary font-semibold shrink-0">
+              <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
+              <span>ডাউনলোড</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -1255,133 +1311,111 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </ul>
           </div>
         </div>
+
+        <!-- Secondary Institutional Sub-band: Innovation & Internal Employee Services -->
+        <div class="mt-gutter-xl pt-gutter-lg border-t border-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-title text-title-md text-on-surface">উদ্ভাবন, সেবা সহজিকরণ ও প্রশিক্ষণ</h3>
+              <span class="px-gutter-sm py-0.5 bg-primary/10 text-primary rounded-sm font-label text-label-sm">উদ্ভাবন</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs font-body text-body-sm">
+              <a href="#innovation" class="text-primary hover:underline">ইনোভেশন ও সেবা সহজিকরণ</a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="https://nbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">বিসিএস (কর) ও শুল্ক প্রশিক্ষণ একাডেমি</a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="#projects" class="text-primary hover:underline">ডিজিটাল সংস্কার ও প্রকল্প</a>
+            </div>
+          </div>
+
+          <div id="webmail" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-title text-title-md text-on-surface">কর্মকর্তা-কর্মচারীদের অভ্যন্তরীণ ই-সেবা</h3>
+              <span class="px-gutter-sm py-0.5 bg-primary/10 text-primary rounded-sm font-label text-label-sm">অভ্যন্তরীণ ব্যবহার</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs font-body text-body-sm">
+              <a href="#dnothi" class="text-primary hover:underline">ডি-নথি (D-Nothi)</a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="#pmis" class="text-primary hover:underline">PMIS</a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="#erequisition" class="text-primary hover:underline">ই-রিকুইজিশন</a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="#webmail-portal" class="text-primary hover:underline">ওয়েবমেইল</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 09 & 10: RESEARCH & STATISTICS + FIELD OFFICES & SUPPORT -->
+    <!-- SECTION 09: CITIZEN SUPPORT, FIELD OFFICES & MAP -->
     <section id="contact" class="py-section-md bg-surface-container-lowest border-b border-outline-variant">
-      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-12 gap-gutter-xl">
-        <!-- SECTION 09: Research & Statistics (5 cols) -->
-        <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-md">
-          <div>
-            <h2 class="font-headline text-headline-md text-on-surface mb-gutter-xs">গবেষণা ও পরিসংখ্যান</h2>
-            <p class="font-body text-body-sm text-on-surface-variant">রাজস্ব আহরণ সংক্রান্ত প্রকাশিত মাসিক ও বার্ষিক প্রতিবেদন।</p>
-          </div>
-          <div class="border border-outline-variant rounded-md divide-y divide-outline-variant bg-surface-container-lowest">
-            <a href="#stat-1" class="p-gutter-md min-h-[56px] flex items-center justify-between gap-gutter-md hover:bg-light-green/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">
-              <div class="flex flex-col gap-gutter-xs min-w-0">
-                <div class="flex items-center gap-gutter-xs">
-                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-light-green text-primary font-label text-label-sm font-semibold">
-                    <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
-                    <span>PDF</span>
-                  </span>
-                  <span class="font-body text-label-sm text-on-surface-variant">অর্থবছর ২০২৫-২৬</span>
-                </div>
-                <span class="font-body text-body-sm font-semibold text-on-surface">২০২৫-২৬ অর্থবছরের জুন&#39;২৬ রাজস্ব পরিসংখ্যান</span>
-              </div>
-              <span class="w-9 h-9 rounded bg-surface-container-low text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
-              </span>
-            </a>
-            <a href="#stat-2" class="p-gutter-md min-h-[56px] flex items-center justify-between gap-gutter-md hover:bg-light-green/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">
-              <div class="flex flex-col gap-gutter-xs min-w-0">
-                <div class="flex items-center gap-gutter-xs">
-                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-light-green text-primary font-label text-label-sm font-semibold">
-                    <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
-                    <span>PDF</span>
-                  </span>
-                  <span class="font-body text-label-sm text-on-surface-variant">অর্থবছর ২০২৫-২৬</span>
-                </div>
-                <span class="font-body text-body-sm font-semibold text-on-surface">২০২৫-২৬ অর্থবছরের জুলাই&#39;২৫ প্রতিবেদন</span>
-              </div>
-              <span class="w-9 h-9 rounded bg-surface-container-low text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
-              </span>
-            </a>
-            <a href="#stat-3" class="p-gutter-md min-h-[56px] flex items-center justify-between gap-gutter-md hover:bg-light-green/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">
-              <div class="flex flex-col gap-gutter-xs min-w-0">
-                <div class="flex items-center gap-gutter-xs">
-                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-light-green text-primary font-label text-label-sm font-semibold">
-                    <span class="material-symbols-outlined text-[16px] text-[#A83838]" aria-hidden="true">picture_as_pdf</span>
-                    <span>PDF</span>
-                  </span>
-                  <span class="font-body text-label-sm text-on-surface-variant">অর্থবছর ২০২৩-২৪</span>
-                </div>
-                <span class="font-body text-body-sm font-semibold text-on-surface">২০২৩-২৪ অর্থবছরের জুন&#39;২৪ বার্ষিক পরিসংখ্যান</span>
-              </div>
-              <span class="w-9 h-9 rounded bg-surface-container-low text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
-              </span>
-            </a>
-          </div>
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">নাগরিক সহায়তা, মাঠ পর্যায়ের অফিস ও মানচিত্র</h2>
+          <p class="font-body text-body-md text-on-surface-variant">সারা দেশে আয়কর অঞ্চল, ভ্যাট কমিশনারেট ও কাস্টমস হাউসের ঠিকানা, মানচিত্র ও জরুরি হেল্পলাইন।</p>
         </div>
 
-        <!-- SECTION 10: Field Offices & Support (7 cols) -->
-        <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
-          <div>
-            <h2 class="font-headline text-headline-md text-on-surface mb-gutter-xs">মাঠ পর্যায়ের অফিস ও নাগরিক সহায়তা</h2>
-            <p class="font-body text-body-sm text-on-surface-variant">সারা দেশে আয়কর অঞ্চল, ভ্যাট কমিশনারেট ও কাস্টমস হাউসের ঠিকানা ও হেল্পলাইন।</p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-stretch">
-            <!-- Left: Interactive Google Map + Address -->
-            <div class="md:col-span-7 bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-              <div class="relative w-full aspect-[16/10] rounded overflow-hidden border border-outline-variant bg-light-green">
-                <div class="absolute inset-0 z-0 flex flex-col items-center justify-center gap-1 p-gutter-md text-center pointer-events-none select-none">
-                  <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">location_on</span>
-                  <span class="font-title text-title-sm text-on-surface">National Board of Revenue (NBR)</span>
-                  <span class="font-body text-label-sm text-on-surface-variant">রাজস্ব ভবন, আগারগাঁও, ঢাকা-১২০৭</span>
-                </div>
-                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2246.36272099741!2d90.371226!3d23.774793!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0b20b091d49%3A0x4855ce43647da223!2sNational%20Board%20of%20Revenue!5e1!3m2!1sen!2sbd!4v1798053691094!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="জাতীয় রাজস্ব বোর্ড (NBR) প্রধান কার্যালয় মানচিত্র" class="relative z-10 w-full h-full border-0"></iframe>
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Left (7 cols): Interactive Google Map + Head Office Address -->
+          <div class="col-span-12 lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="relative w-full aspect-[16/9] rounded overflow-hidden border border-outline-variant bg-light-green">
+              <div class="absolute inset-0 z-0 flex flex-col items-center justify-center gap-1 p-gutter-md text-center pointer-events-none select-none">
+                <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">location_on</span>
+                <span class="font-title text-title-sm text-on-surface">National Board of Revenue (NBR)</span>
+                <span class="font-body text-label-sm text-on-surface-variant">রাজস্ব ভবন, আগারগাঁও, ঢাকা-১২০৭</span>
               </div>
-              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
-                <h3 class="font-title text-title-md text-on-surface">প্রধান কার্যালয় ও মাঠ পর্যায়ের অফিস</h3>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2246.36272099741!2d90.371226!3d23.774793!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0b20b091d49%3A0x4855ce43647da223!2sNational%20Board%20of%20Revenue!5e1!3m2!1sen!2sbd!4v1798053691094!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="জাতীয় রাজস্ব বোর্ড (NBR) প্রধান কার্যালয় মানচিত্র" class="relative z-10 w-full h-full border-0"></iframe>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="font-title text-title-md text-on-surface">প্রধান কার্যালয় (রাজস্ব ভবন)</h3>
                 <p class="font-body text-body-sm text-on-surface-variant">রাজস্ব ভবন, প্লট-এফ ১/এ, শেরেবাংলা নগর, আগারগাঁও, ঢাকা-১২০৭</p>
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=National+Board+of+Revenue+Rajashwa+Bhaban+Agargaon+Dhaka+1207" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 self-start min-h-[36px] font-body text-label-lg text-primary font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
-                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
-                  <span>Google Maps-এ দিকনির্দেশনা দেখুন</span>
-                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">open_in_new</span>
-                </a>
               </div>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=National+Board+of+Revenue+Rajashwa+Bhaban+Agargaon+Dhaka+1207" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 min-h-[40px] px-gutter-sm font-body text-label-lg text-primary font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded shrink-0">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Google Maps-এ দিকনির্দেশনা দেখুন</span>
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right (5 cols): Emergency Hotlines & Field Office Directory -->
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-md justify-between">
+            <div class="bg-surface-container-lowest border border-outline-variant border-l-4 border-l-primary rounded-md p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-center">
+              <div class="flex items-center gap-gutter-xs pb-gutter-xs border-b border-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">support_agent</span>
+                <h3 class="font-title text-title-md text-on-surface">জরুরি হটলাইন ও অভিযোগ কেন্দ্র</h3>
+              </div>
+              <ul class="font-body text-body-sm text-on-surface flex flex-col gap-gutter-xs tabular-nums">
+                <li class="flex items-center justify-between gap-2 py-1.5 border-b border-outline-variant/60">
+                  <span class="text-on-surface-variant">ই-রিটার্ন হটলাইন</span>
+                  <a href="tel:09643717171" class="font-mono font-semibold text-primary hover:underline">09643717171</a>
+                </li>
+                <li class="flex items-center justify-between gap-2 py-1.5 border-b border-outline-variant/60">
+                  <span class="text-on-surface-variant">উৎসে কর হটলাইন</span>
+                  <a href="tel:09612282727" class="font-mono font-semibold text-primary hover:underline">09612282727</a>
+                </li>
+                <li class="flex items-center justify-between gap-2 py-1.5 border-b border-outline-variant/60">
+                  <span class="text-on-surface-variant">ভ্যাট অনলাইন</span>
+                  <a href="tel:16555" class="font-mono font-semibold text-primary hover:underline">16555</a>
+                </li>
+                <li class="flex items-center justify-between gap-2 py-1.5 border-b border-outline-variant/60">
+                  <span class="text-on-surface-variant">আয়কর (জাতীয় তথ্য সেবা)</span>
+                  <a href="tel:333" class="font-mono font-semibold text-primary hover:underline">333</a>
+                </li>
+                <li class="flex items-center justify-between gap-2 py-1.5">
+                  <span class="text-on-surface-variant">বাংলাদেশ সিঙ্গেল উইন্ডো (BSW)</span>
+                  <a href="tel:16139" class="font-mono font-semibold text-primary hover:underline">16139</a>
+                </li>
+              </ul>
             </div>
 
-            <!-- Right: Emergency Hotlines & Field Office Directory -->
-            <div class="md:col-span-5 flex flex-col gap-gutter-md justify-between">
-              <div class="bg-surface-container-lowest border border-outline-variant border-l-4 border-l-primary rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-                <div class="flex items-center gap-gutter-xs">
-                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">support_agent</span>
-                  <h3 class="font-title text-title-md text-on-surface">জরুরি হটলাইন ও অভিযোগ কেন্দ্র</h3>
-                </div>
-                <ul class="font-body text-body-sm text-on-surface flex flex-col gap-gutter-xs tabular-nums">
-                  <li class="flex items-center justify-between gap-2 py-1 border-b border-outline-variant/60">
-                    <span class="text-on-surface-variant">ই-রিটার্ন হটলাইন</span>
-                    <a href="tel:09643717171" class="font-mono font-semibold text-primary hover:underline">09643717171</a>
-                  </li>
-                  <li class="flex items-center justify-between gap-2 py-1 border-b border-outline-variant/60">
-                    <span class="text-on-surface-variant">উৎসে কর হটলাইন</span>
-                    <a href="tel:09612282727" class="font-mono font-semibold text-primary hover:underline">09612282727</a>
-                  </li>
-                  <li class="flex items-center justify-between gap-2 py-1 border-b border-outline-variant/60">
-                    <span class="text-on-surface-variant">ভ্যাট অনলাইন</span>
-                    <a href="tel:16555" class="font-mono font-semibold text-primary hover:underline">16555</a>
-                  </li>
-                  <li class="flex items-center justify-between gap-2 py-1 border-b border-outline-variant/60">
-                    <span class="text-on-surface-variant">আয়কর (জাতীয় তথ্য সেবা)</span>
-                    <a href="tel:333" class="font-mono font-semibold text-primary hover:underline">333</a>
-                  </li>
-                  <li class="flex items-center justify-between gap-2 py-1">
-                    <span class="text-on-surface-variant">বাংলাদেশ সিঙ্গেল উইন্ডো (BSW)</span>
-                    <a href="tel:16139" class="font-mono font-semibold text-primary hover:underline">16139</a>
-                  </li>
-                </ul>
-              </div>
-
-              <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
-                <a href="https://nbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-1 font-title text-title-md text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
-                  <span>মাঠ পর্যায়ের অফিস ডিরেক্টরি</span>
-                  <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
-                </a>
-                <p class="font-body text-body-sm text-on-surface-variant">আয়কর অঞ্চল, ভ্যাট কমিশনারেট ও কাস্টমস হাউসের অফিসের ঠিকানা ও যোগাযোগের তথ্য দেখুন।</p>
-              </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <a href="https://nbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-1 font-title text-title-md text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand rounded">
+                <span>মাঠ পর্যায়ের অফিস ডিরেক্টরি</span>
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+              </a>
+              <p class="font-body text-body-sm text-on-surface-variant">আয়কর অঞ্চল, ভ্যাট কমিশনারেট ও কাস্টমস হাউসের অফিসের ঠিকানা ও যোগাযোগের তথ্য দেখুন।</p>
             </div>
           </div>
         </div>
@@ -1440,10 +1474,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <div class="pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm text-on-surface-variant">
         <span>স্বত্ব © ২০১১-২০২৬ জাতীয় রাজস্ব বোর্ড (NBR), বাংলাদেশ</span>
-        <a href="https://bangladesh.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-primary hover:underline font-medium">
-          <span>জাতীয় সংগীত: আমার সোনার বাংলা</span>
-          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
-        </a>
+        <div class="inline-flex items-center gap-gutter-xs">
+          <button type="button" id="anthem-toggle-btn" aria-pressed="false" aria-label="জাতীয় সংগীত: আমার সোনার বাংলা — বাজান বা থামান" class="inline-flex items-center gap-1.5 px-gutter-sm py-1 rounded-sm border border-outline-variant bg-surface-container-low text-primary hover:bg-primary-container transition-colors font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">
+            <span id="anthem-toggle-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">play_arrow</span>
+            <span id="anthem-toggle-label">জাতীয় সংগীত: আমার সোনার বাংলা</span>
+          </button>
+          <audio id="bd-national-anthem" preload="none" src="../../uploads/bd_national_anthem-abc379.mp3"></audio>
+        </div>
         <span>স্বাধীন ইউআই/ইউএক্স রিডিজাইন কনসেপ্ট (২০২৬) — অফিশিয়াল সরকারি ওয়েবসাইট নয়</span>
       </div>
     </div>
@@ -1742,6 +1779,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       if (playOverlay) playOverlay.addEventListener('click', loadVideo);
       if (playBtn) playBtn.addEventListener('click', loadVideo);
+    })();
+
+    // National Anthem Play/Pause Toggle (no autoplay)
+    (function () {
+      const btn = document.getElementById('anthem-toggle-btn');
+      const audio = document.getElementById('bd-national-anthem');
+      const icon = document.getElementById('anthem-toggle-icon');
+      const label = document.getElementById('anthem-toggle-label');
+      if (!btn || !audio) return;
+
+      function setPlaying(playing) {
+        btn.setAttribute('aria-pressed', String(playing));
+        if (icon) icon.textContent = playing ? 'pause' : 'play_arrow';
+        if (label) {
+          label.textContent = playing
+            ? 'জাতীয় সংগীত বাজছে (থামান)'
+            : 'জাতীয় সংগীত: আমার সোনার বাংলা';
+        }
+      }
+
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+        } else {
+          audio.pause();
+          setPlaying(false);
+        }
+      });
+
+      audio.addEventListener('ended', () => setPlaying(false));
     })();
   </script>
 
