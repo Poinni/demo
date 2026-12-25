@@ -356,340 +356,370 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- SECTION 03: CORE E-SERVICES & AUDIENCE GATEWAY -->
     <section id="e-services" class="py-section-md bg-surface-container-lowest border-b border-outline-variant">
       <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl">
-        <!-- Section Header (Clean Editorial, No Decorative Image) -->
+        <!-- Section Header -->
         <div class="flex flex-col gap-1.5 mb-gutter-xl max-w-2xl">
           <span class="font-body text-label-md text-primary font-semibold tracking-wide">ডিজিটাল করদাতা সেবা</span>
           <h2 class="font-headline text-headline-lg text-on-surface">সর্বাধিক ব্যবহৃত করদাতা ও ই-সেবাসমূহ</h2>
-          <p class="font-body text-body-md text-on-surface-variant leading-relaxed">নাগরিক, ব্যবসায়ী ও আমদানি-রপ্তানিকারকদের দৈনন্দিন প্রয়োজনের জন্য এনবিআরের প্রধান অনলাইন সেবা ও নির্দেশিকা।</p>
+          <p class="font-body text-body-md text-on-surface-variant leading-relaxed">নাগরিক, ব্যবসায়ী ও আমদানি-রপ্তানিকারকদের দৈনন্দিন প্রয়োজনের জন্য এনবিআরের প্রধান অনলাইন সেবা ও যাচাইকরণ মাধ্যম।</p>
         </div>
 
-        <!-- Primary Desktop Composition (8:4 Split — e-Services Left, Integrated BIN Verification Right) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start mb-gutter-xl">
-          <!-- Left (8 cols): Featured e-Return Spotlight + 5 Primary Services -->
-          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
-            <!-- Featured e-Return Spotlight (Primary Focal Point) -->
-            <div data-component-id="card-featured" data-component-type="card" data-component-variant="featured" class="bg-surface border border-primary/20 border-t-4 border-t-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-primary/10 text-primary rounded-full font-body text-label-sm font-semibold">
-                  <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
-                  <span>অগ্রাধিকার সেবা · ২০২৬–২৭</span>
-                </span>
-                <span class="w-9 h-9 rounded-full bg-primary/10 text-primary inline-flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
-                </span>
+        <!-- VIEW 1 (Default): 60:40 Equal-Height Two-Column Composition -->
+        <div id="primary-services-view" class="transition-opacity duration-200">
+          <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-gutter-xl items-stretch">
+
+            <!-- LEFT COLUMN (60%): Seven Main Services (1 Featured + 2x3 Grid) -->
+            <div class="flex flex-col gap-gutter-md h-full">
+              <!-- 1. Featured Service: e-Return -->
+              <div data-component-id="card-featured" data-component-type="card" data-component-variant="featured" class="bg-surface border border-primary/25 border-t-4 border-t-primary rounded-md p-gutter-lg flex flex-col gap-gutter-sm shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-primary/10 text-primary rounded-full font-body text-label-sm font-semibold">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                    <span>অগ্রাধিকার সেবা · ই-রিটার্ন</span>
+                  </span>
+                  <span class="w-9 h-9 rounded-md bg-primary/10 text-primary inline-flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
+                  </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+                  <div class="md:col-span-7 flex flex-col gap-1.5">
+                    <h3 class="font-headline text-headline-sm text-on-surface leading-snug">e-Return — অনলাইনে আয়কর রিটার্ন দাখিল</h3>
+                    <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">ব্যক্তি শ্রেণির করদাতাদের জন্য সহজ ধাপে অনলাইনে আয়কর রিটার্ন দাখিল, কর হিসাব এবং তাৎক্ষণিক প্রাপ্তি স্বীকারপত্র সংগ্রহ।</p>
+                  </div>
+
+                  <div class="md:col-span-5 flex flex-col gap-1.5">
+                    <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-gutter-md bg-primary text-on-primary rounded-md font-body text-label-lg font-semibold hover:bg-primary/90 transition-colors duration-200 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand focus-visible:ring-offset-2">
+                      <span>ই-রিটার্ন শুরু করুন</span>
+                      <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                    </a>
+
+                    <details class="group">
+                      <summary class="inline-flex items-center gap-1 cursor-pointer list-none font-body text-label-sm font-medium text-on-surface-variant hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded py-0.5 transition-colors">
+                        <span>অব্যাহতি ও হটলাইন নির্দেশিকা</span>
+                        <span class="material-symbols-outlined text-[15px] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p class="mt-gutter-xs p-gutter-sm bg-surface-container-lowest border border-outline-variant rounded-md font-body text-body-sm text-on-surface-variant leading-relaxed">
+                        ৬৫+ বছর প্রবীণ, বিশেষ চাহিদাসম্পন্ন, প্রবাসী বাংলাদেশি ও মৃত করদাতার প্রতিনিধির জন্য অনলাইন দাখিল ঐচ্ছিক। ই-রিটার্ন হটলাইন: <a href="tel:09643717171" class="font-mono font-semibold text-primary hover:underline">09643717171</a>
+                      </p>
+                    </details>
+                  </div>
+                </div>
               </div>
 
-              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-end">
-                <div class="md:col-span-7 flex flex-col gap-2.5">
-                  <h3 class="font-headline text-headline-sm text-on-surface leading-snug">আয়কর রিটার্ন দাখিল (ই-রিটার্ন)</h3>
-                  <p class="font-body text-body-md text-on-surface-variant leading-relaxed">ব্যক্তি শ্রেণির করদাতাদের জন্য সহজ ধাপে অনলাইনে আয়কর রিটার্ন দাখিল, কর হিসাব এবং তাৎক্ষণিক প্রাপ্তি স্বীকারপত্র সংগ্রহ।</p>
-                  <div class="pt-1 flex flex-col gap-1.5 font-body text-body-sm text-on-surface-variant">
-                    <span class="inline-flex items-center gap-2 text-on-surface font-medium">
-                      <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">verified_user</span>
-                      <span>সকল ব্যক্তি শ্রেণির করদাতার জন্য অনলাইন দাখিল বাধ্যতামূলক</span>
+              <!-- Remaining Six Services: 2-Column × 3-Row Equal-Size Grid -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md flex-1">
+                <!-- 2. e-TIN -->
+                <a href="https://secure.incometax.gov.bd/TINHome" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">badge</span>
                     </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">e-TIN</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">TIN নিবন্ধন ও সনদ</p>
+                    </div>
                   </div>
-                </div>
-
-                <div class="md:col-span-5 flex flex-col gap-gutter-sm">
-                  <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-gutter-lg bg-primary text-on-primary rounded-md font-body text-label-lg font-semibold hover:bg-primary/90 transition-all duration-200 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand focus-visible:ring-offset-2">
-                    <span>ই-রিটার্ন শুরু করুন</span>
-                    <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                  </a>
-
-                  <details class="group">
-                    <summary class="inline-flex items-center gap-1 cursor-pointer list-none font-body text-body-sm font-medium text-on-surface-variant hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded py-1 transition-colors">
-                      <span>অব্যাহতি ও হটলাইন নির্দেশিকা</span>
-                      <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
-                    </summary>
-                    <p class="mt-gutter-xs p-gutter-sm bg-surface-container-lowest border border-outline-variant rounded-md font-body text-body-sm text-on-surface-variant leading-relaxed">
-                      ৬৫+ বছর প্রবীণ, বিশেষ চাহিদাসম্পন্ন, প্রবাসী বাংলাদেশি ও মৃত করদাতার প্রতিনিধির জন্য অনলাইন দাখিল ঐচ্ছিক। ই-রিটার্ন হটলাইন: <a href="tel:09643717171" class="font-mono font-semibold text-primary hover:underline">09643717171</a>
-                    </p>
-                  </details>
-                </div>
-              </div>
-            </div>
-
-            <!-- 5 Primary Services (Editorial Service List) -->
-            <div class="border-y border-outline-variant divide-y divide-outline-variant/80 flex flex-col">
-              <!-- 1. e-TIN -->
-              <a href="https://secure.incometax.gov.bd/TINHome" target="_blank" rel="noopener noreferrer" class="group px-3.5 py-3 border-l-2 border-l-transparent hover:border-l-primary hover:bg-surface flex items-center justify-between gap-gutter-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-                <div class="flex items-center gap-gutter-md min-w-0">
-                  <span class="w-9 h-9 rounded-full bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
-                    <span class="material-symbols-outlined text-[19px]" aria-hidden="true">badge</span>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>পোর্টালে যান</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
                   </span>
-                  <div class="flex flex-col gap-0.5 min-w-0">
-                    <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">ই-টিআইএন (e-TIN)</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant leading-snug">নতুন ১২-ডিজিট টিআইএন নিবন্ধন, তথ্য হালনাগাদ ও সনদ ডাউনলোড</p>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-body text-label-md font-semibold text-primary shrink-0">
-                  <span class="hidden sm:inline">আবেদন করুন</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                </span>
-              </a>
-
-              <!-- 2. e-Payment (a-Chalan) -->
-              <a href="https://a-challan.gov.bd/" target="_blank" rel="noopener noreferrer" class="group px-3.5 py-3 border-l-2 border-l-transparent hover:border-l-primary hover:bg-surface flex items-center justify-between gap-gutter-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-                <div class="flex items-center gap-gutter-md min-w-0">
-                  <span class="w-9 h-9 rounded-full bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
-                    <span class="material-symbols-outlined text-[19px]" aria-hidden="true">payments</span>
-                  </span>
-                  <div class="flex flex-col gap-0.5 min-w-0">
-                    <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">চালান (এ-চালান / ই-পেমেন্ট)</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant leading-snug">অনলাইন ব্যাংকিং, কার্ড বা এমএফএস-এর মাধ্যমে আয়কর, ভ্যাট ও শুল্ক পরিশোধ</p>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-body text-label-md font-semibold text-primary shrink-0">
-                  <span class="hidden sm:inline">পরিশোধ করুন</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                </span>
-              </a>
-
-              <!-- 3. VAT -->
-              <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group px-3.5 py-3 border-l-2 border-l-transparent hover:border-l-primary hover:bg-surface flex items-center justify-between gap-gutter-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-                <div class="flex items-center gap-gutter-md min-w-0">
-                  <span class="w-9 h-9 rounded-full bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
-                    <span class="material-symbols-outlined text-[19px]" aria-hidden="true">storefront</span>
-                  </span>
-                  <div class="flex flex-col gap-0.5 min-w-0">
-                    <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">ভ্যাট (ই-ভ্যাট)</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant leading-snug">অনলাইন ভ্যাট নিবন্ধন, মাসিক রিটার্ন দাখিল ও ভ্যাট ক্যালকুলেটর</p>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-body text-label-md font-semibold text-primary shrink-0">
-                  <span class="hidden sm:inline">পোর্টালে যান</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                </span>
-              </a>
-
-              <!-- 4. PSR Verification -->
-              <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group px-3.5 py-3 border-l-2 border-l-transparent hover:border-l-primary hover:bg-surface flex items-center justify-between gap-gutter-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-                <div class="flex items-center gap-gutter-md min-w-0">
-                  <span class="w-9 h-9 rounded-full bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
-                    <span class="material-symbols-outlined text-[19px]" aria-hidden="true">fact_check</span>
-                  </span>
-                  <div class="flex flex-col gap-0.5 min-w-0">
-                    <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">পিএসআর (PSR) যাচাই</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant leading-snug">দাখিলকৃত আয়কর রিটার্ন এবং পিএসআর প্রমাণপত্র অনলাইনে যাচাই</p>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-body text-label-md font-semibold text-primary shrink-0">
-                  <span class="hidden sm:inline">যাচাই করুন</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                </span>
-              </a>
-
-              <!-- 5. Customs & Trade -->
-              <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="group px-3.5 py-3 border-l-2 border-l-transparent hover:border-l-primary hover:bg-surface flex items-center justify-between gap-gutter-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-                <div class="flex items-center gap-gutter-md min-w-0">
-                  <span class="w-9 h-9 rounded-full bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
-                    <span class="material-symbols-outlined text-[19px]" aria-hidden="true">local_shipping</span>
-                  </span>
-                  <div class="flex flex-col gap-0.5 min-w-0">
-                    <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">কাস্টমস ও বাণিজ্য সেবা</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant leading-snug">অ্যাসাইকুডা ওয়ার্ল্ড, বাংলাদেশ সিঙ্গেল উইন্ডো (BSW) ও অপারেটিভ ট্যারিফ</p>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-body text-label-md font-semibold text-primary shrink-0">
-                  <span class="hidden sm:inline">পোর্টালে যান</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                </span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right (4 cols): Integrated BIN Verification + Compact Support List -->
-          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
-            <aside id="bin-lookup" class="bg-surface-container-lowest border border-outline-variant border-t-2 border-t-primary/60 rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
-              <div class="flex flex-col gap-1 pb-gutter-sm border-b border-outline-variant">
-                <span class="font-label text-label-sm text-primary font-semibold uppercase tracking-wide">BIN / eBIN Verification</span>
-                <h3 class="font-title text-title-lg text-on-surface">বিআইএন (BIN) যাচাই</h3>
-                <p class="font-body text-body-sm text-on-surface-variant leading-snug text-balance">প্রতিষ্ঠানের ১৩-ডিজিট অথবা ৯-ডিজিট বিআইএন নম্বর যাচাই করুন।</p>
-              </div>
-
-              <!-- Selectable BIN Type -->
-              <div class="flex gap-1 border border-outline-variant bg-surface p-1 rounded-md" role="group" aria-label="বিআইএন ধরন">
-                <button type="button" data-bin-type="13" aria-pressed="true" class="bin-type-btn flex-1 min-h-10 rounded bg-primary text-on-primary font-body text-label-md font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">১৩ ডিজিট BIN</button>
-                <button type="button" data-bin-type="9" aria-pressed="false" class="bin-type-btn flex-1 min-h-10 rounded text-on-surface-variant hover:text-on-surface font-body text-label-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">৯ ডিজিট eBIN</button>
-              </div>
-
-              <!-- Shared Adaptive Numeric Form -->
-              <form id="bin-lookup-form" novalidate class="flex flex-col gap-gutter-sm">
-                <div class="flex items-center justify-between gap-2">
-                  <label for="bin-input" class="font-body text-label-md font-semibold text-on-surface">নম্বর লিখুন</label>
-                  <span id="bin-digit-counter" class="font-mono text-label-sm text-on-surface-variant tabular-nums">0/13</span>
-                </div>
-
-                <input id="bin-input" type="text" inputmode="numeric" autocomplete="off" maxlength="13" aria-describedby="bin-format-hint bin-validation-msg" placeholder="১৩-ডিজিট বিআইএন নম্বর লিখুন..." class="min-h-[44px] px-gutter-md rounded-md border border-on-surface-variant/35 bg-surface-container-lowest font-mono text-mono-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors">
-
-                <p id="bin-format-hint" class="font-body text-label-sm text-on-surface-variant">ফরম্যাট: ১৩টি সংখ্যা (যেমন: 0012345670101)</p>
-                <p id="bin-validation-msg" hidden role="alert" class="font-body text-label-sm text-error leading-snug"></p>
-
-                <button type="submit" class="mt-1 min-h-[44px] px-gutter-md bg-primary/10 text-primary border border-primary/35 hover:bg-primary hover:text-on-primary hover:border-primary rounded-md font-body text-label-lg font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand focus-visible:ring-offset-2">
-                  যাচাই করুন
-                </button>
-              </form>
-
-              <div id="bin-result" hidden class="p-gutter-sm rounded-md border border-primary/25 bg-surface font-body text-body-sm text-on-surface leading-relaxed"></div>
-
-              <p class="font-body text-label-sm text-on-surface-variant pt-gutter-sm border-t border-outline-variant leading-snug">
-                ভ্যাট পোর্টালের (<span class="font-mono">vat.gov.bd</span>) নির্ধারিত ১৩ বা ৯ ডিজিট ফরম্যাট অনুসারে।
-              </p>
-            </aside>
-
-            <!-- Compact Integrated BIN Help Section (বিআইএন যাচাইয়ে সহায়তা) -->
-            <div class="bg-surface/65 border border-outline-variant rounded-md px-gutter-lg py-gutter-md flex flex-col">
-              <h4 class="font-title text-title-md text-on-surface pb-2 border-b border-outline-variant">বিআইএন যাচাইয়ে সহায়তা</h4>
-
-              <div class="divide-y divide-outline-variant/80 flex flex-col">
-                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
-                  <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">menu_book</span>
-                    <span>BIN ও eBIN সম্পর্কিত নির্দেশিকা</span>
-                  </span>
-                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">open_in_new</span>
                 </a>
 
-                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
-                  <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">storefront</span>
-                    <span>ভ্যাট নিবন্ধন ও অনলাইন সেবা</span>
+                <!-- 3. e-VAT / eBIN -->
+                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">storefront</span>
+                    </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">e-VAT / eBIN</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">ভ্যাট নিবন্ধন ও BIN সেবা</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>পোর্টালে যান</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
                   </span>
-                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">open_in_new</span>
                 </a>
 
-                <a href="#tax-info" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
-                  <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">help_outline</span>
-                    <span>NBR-এর FAQ ও যোগাযোগ</span>
+                <!-- 4. ePayment / a-Chalan -->
+                <a href="https://a-challan.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">payments</span>
+                    </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">ePayment / a-Chalan</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">অনলাইনে কর ও সরকারি চালান পরিশোধ</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>পরিশোধ করুন</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
                   </span>
-                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <!-- 5. Customs / ASYCUDA -->
+                <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">local_shipping</span>
+                    </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">Customs / ASYCUDA</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">কাস্টমস ও আমদানি-রপ্তানি কার্যক্রম</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>পোর্টালে যান</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                  </span>
+                </a>
+
+                <!-- 6. Bangladesh Single Window (BSW) -->
+                <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">hub</span>
+                    </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">Bangladesh Single Window (BSW)</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">সমন্বিত বাণিজ্য সেবা</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>পোর্টালে যান</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                  </span>
+                </a>
+
+                <!-- 7. Baggage Rules -->
+                <a href="https://nbr.gov.bd/information-library/baggage-rules/ban" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-md flex flex-col justify-between gap-2.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex items-start gap-3">
+                    <span class="w-9 h-9 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">luggage</span>
+                    </span>
+                    <div class="flex flex-col gap-0.5 min-w-0">
+                      <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">Baggage Rules</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant leading-snug">যাত্রীদের ব্যাগেজ বিধিমালা</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                    <span>বিস্তারিত দেখুন</span>
+                    <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                  </span>
                 </a>
               </div>
             </div>
-          </div>
-        </div>
 
-        <!-- Audience Gateway Separation (1px Divider + Understated Label) -->
-        <div class="border-t border-outline-variant pt-gutter-lg mb-gutter-md">
-          <p class="font-body text-label-md font-semibold text-on-surface-variant mb-gutter-sm">আপনার ধরন অনুযায়ী সেবা খুঁজুন</p>
-          <div id="audience-gateway" class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant border-y border-outline-variant">
-            <a href="#ereturn-guide" class="group py-4 md:pr-8 flex items-start justify-between gap-gutter-md hover:bg-surface/60 px-3 md:px-0 md:pl-2 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <div class="flex items-start gap-gutter-sm">
-                <span class="material-symbols-outlined text-[20px] text-primary mt-0.5 shrink-0" aria-hidden="true">person</span>
-                <div class="flex flex-col gap-1">
-                  <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">ব্যক্তি করদাতা</span>
-                  <p class="font-body text-body-sm text-on-surface-variant text-balance leading-snug">আয়কর পরিপত্র, রিটার্ন নির্দেশিকা ও বিনিয়োগ রেয়াত।</p>
+            <!-- RIGHT COLUMN (40%): Full-Height Dedicated BIN Search + Guidance Panel -->
+            <aside id="bin-lookup" class="h-full bg-surface-container-lowest border border-outline-variant border-t-2 border-t-primary/60 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+              <!-- Top: BIN Search Form -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-1 pb-gutter-sm border-b border-outline-variant">
+                  <span class="font-label text-label-sm text-primary font-semibold uppercase tracking-wide">BIN / eBIN Verification</span>
+                  <h3 class="font-title text-title-lg text-on-surface">BIN যাচাই</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug text-balance">প্রতিষ্ঠানের ১৩-ডিজিট BIN অথবা ৯-ডিজিট eBIN নম্বরের ফরম্যাট যাচাই করুন।</p>
                 </div>
-              </div>
-              <span class="material-symbols-outlined text-[18px] text-primary/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-            </a>
 
-            <a href="#bin-lookup" class="group py-4 md:px-8 flex items-start justify-between gap-gutter-md hover:bg-surface/60 px-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <div class="flex items-start gap-gutter-sm">
-                <span class="material-symbols-outlined text-[20px] text-primary mt-0.5 shrink-0" aria-hidden="true">business</span>
-                <div class="flex flex-col gap-1">
-                  <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">ব্যবসা ও ভ্যাট</span>
-                  <p class="font-body text-body-sm text-on-surface-variant text-balance leading-snug">বিআইএন যাচাই, উৎসে কর ও ভ্যাট কমপ্লায়েন্স।</p>
+                <!-- Selectable BIN Type -->
+                <div class="flex gap-1 border border-outline-variant bg-surface p-1 rounded-md" role="group" aria-label="বিআইএন ধরন">
+                  <button type="button" data-bin-type="13" aria-pressed="true" class="bin-type-btn flex-1 min-h-10 rounded bg-primary text-on-primary font-body text-label-md font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">১৩ ডিজিট BIN</button>
+                  <button type="button" data-bin-type="9" aria-pressed="false" class="bin-type-btn flex-1 min-h-10 rounded text-on-surface-variant hover:text-on-surface font-body text-label-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand">৯ ডিজিট eBIN</button>
                 </div>
-              </div>
-              <span class="material-symbols-outlined text-[18px] text-primary/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-            </a>
 
-            <a href="#customs" class="group py-4 md:pl-8 flex items-start justify-between gap-gutter-md hover:bg-surface/60 px-3 md:pr-2 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <div class="flex items-start gap-gutter-sm">
-                <span class="material-symbols-outlined text-[20px] text-primary mt-0.5 shrink-0" aria-hidden="true">public</span>
-                <div class="flex flex-col gap-1">
-                  <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">আমদানি ও রপ্তানি</span>
-                  <p class="font-body text-body-sm text-on-surface-variant text-balance leading-snug">ট্যারিফ শিডিউল, বন্ড নীতি ও ব্যাগেজ রুলস।</p>
-                </div>
-              </div>
-              <span class="material-symbols-outlined text-[18px] text-primary/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Secondary Access Bar (অন্যান্য ই-সেবা + Official Helpline) -->
-        <div id="all-eservices" class="pt-gutter-xs">
-          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
-            <button type="button" id="other-eservices-toggle" aria-expanded="false" aria-controls="other-eservices-panel" onclick="(function(btn){var p=document.getElementById(&#39;other-eservices-panel&#39;);var open=btn.getAttribute(&#39;aria-expanded&#39;)===&#39;true&#39;;btn.setAttribute(&#39;aria-expanded&#39;,String(!open));var icon=btn.querySelector(&#39;[data-chevron]&#39;);if(icon){icon.classList.toggle(&#39;rotate-180&#39;,!open);}if(p){p.classList.toggle(&#39;grid-rows-[1fr]&#39;,!open);p.classList.toggle(&#39;grid-rows-[0fr]&#39;,open);p.classList.toggle(&#39;opacity-100&#39;,!open);p.classList.toggle(&#39;opacity-0&#39;,open);p.classList.toggle(&#39;mt-gutter-md&#39;,!open);}})(this)" class="group inline-flex items-center gap-2 min-h-[44px] px-4 py-2 bg-surface hover:bg-primary/10 border border-primary/25 hover:border-primary/50 rounded-md font-body text-label-lg font-semibold text-primary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
-              <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">apps</span>
-              <span>অন্যান্য ই-সেবা</span>
-              <span data-chevron class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 ml-0.5" aria-hidden="true">expand_more</span>
-            </button>
-
-            <a href="#contact" class="inline-flex items-center gap-1.5 font-body text-body-sm font-medium text-on-surface-variant hover:text-primary transition-colors">
-              <span>সকল হটলাইন ও অভিযোগ কেন্দ্র</span>
-              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
-            </a>
-          </div>
-
-          <!-- Expanded Editorial Service Directory (Smooth Grid-Row Transition) -->
-          <div id="other-eservices-panel" class="grid grid-rows-[0fr] opacity-0 transition-[grid-template-rows,opacity,margin] duration-300 ease-out">
-            <div class="overflow-hidden">
-              <div class="bg-surface/45 border-y border-outline-variant py-gutter-lg px-gutter-md md:px-gutter-lg">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg">
-                  <!-- Group 1: আয়কর -->
-                  <div class="flex flex-col gap-1.5">
-                    <h4 class="font-body text-label-md font-semibold text-primary pb-2 border-b border-outline-variant/80">আয়কর</h4>
-                    <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2 flex items-start justify-between gap-gutter-md rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      <div class="flex flex-col gap-0.5 min-w-0">
-                        <span class="font-body text-body-md font-semibold text-on-surface group-hover:text-primary group-hover:underline underline-offset-4 transition-colors duration-150">উৎসে কর (e-TDS)</span>
-                        <span class="font-body text-body-sm text-on-surface-variant leading-snug">উৎসে কর কর্তন ও ইলেকট্রনিক দাখিল পোর্টাল</span>
-                      </div>
-                      <span class="material-symbols-outlined text-[17px] text-on-surface-variant/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                    </a>
+                <!-- Shared Adaptive Numeric Form -->
+                <form id="bin-lookup-form" novalidate class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <label for="bin-input" class="font-body text-label-md font-semibold text-on-surface">নম্বর লিখুন</label>
+                    <span id="bin-digit-counter" class="font-mono text-label-sm text-on-surface-variant tabular-nums">0/13</span>
                   </div>
 
-                  <!-- Group 2: ভ্যাট -->
-                  <div class="flex flex-col gap-1.5">
-                    <h4 class="font-body text-label-md font-semibold text-primary pb-2 border-b border-outline-variant/80">ভ্যাট</h4>
-                    <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2 flex items-start justify-between gap-gutter-md rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      <div class="flex flex-col gap-0.5 min-w-0">
-                        <span class="font-body text-body-md font-semibold text-on-surface group-hover:text-primary group-hover:underline underline-offset-4 transition-colors duration-150">ইএফডিএমএস (EFDMS)</span>
-                        <span class="font-body text-body-sm text-on-surface-variant leading-snug">ইলেকট্রনিক ফিসকাল ডিভাইস ও ভ্যাট চালান ব্যবস্থা</span>
-                      </div>
-                      <span class="material-symbols-outlined text-[17px] text-on-surface-variant/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                    </a>
-                  </div>
+                  <input id="bin-input" type="text" inputmode="numeric" autocomplete="off" maxlength="13" aria-describedby="bin-format-hint bin-validation-msg" placeholder="১৩-ডিজিট বিআইএন নম্বর লিখুন..." class="min-h-[44px] px-gutter-md rounded-md border border-on-surface-variant/35 bg-surface-container-lowest font-mono text-mono-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors">
 
-                  <!-- Group 3: কাস্টমস ও বাণিজ্য -->
-                  <div class="flex flex-col gap-1.5">
-                    <h4 class="font-body text-label-md font-semibold text-primary pb-2 border-b border-outline-variant/80">কাস্টমস ও বাণিজ্য</h4>
-                    <div class="flex flex-col divide-y divide-outline-variant/50">
-                      <a href="https://nbr.gov.bd/information-library/baggage-rules/ban" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-start justify-between gap-gutter-md rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                        <div class="flex flex-col gap-0.5 min-w-0">
-                          <span class="font-body text-body-md font-semibold text-on-surface group-hover:text-primary group-hover:underline underline-offset-4 transition-colors duration-150">ব্যাগেজ রুলস</span>
-                          <span class="font-body text-body-sm text-on-surface-variant leading-snug">বিদেশ ফেরত যাত্রীদের শুল্কমুক্ত ও শুল্কযোগ্য পণ্যের নির্দেশিকা</span>
-                        </div>
-                        <span class="material-symbols-outlined text-[17px] text-on-surface-variant/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                      </a>
+                  <p id="bin-format-hint" class="font-body text-label-sm text-on-surface-variant">ফরম্যাট: ১৩টি সংখ্যা (যেমন: 0012345670101)</p>
+                  <p id="bin-validation-msg" hidden role="alert" class="font-body text-label-sm text-error leading-snug"></p>
 
-                      <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-start justify-between gap-gutter-md rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                        <div class="flex flex-col gap-0.5 min-w-0">
-                          <span class="font-body text-body-md font-semibold text-on-surface group-hover:text-primary group-hover:underline underline-offset-4 transition-colors duration-150">ট্যারিফ শিডিউল ও বন্ড নীতি</span>
-                          <span class="font-body text-body-sm text-on-surface-variant leading-snug">আমদানি-রপ্তানি শুল্ক হার ও বন্ডেড ওয়্যারহাউস তথ্য</span>
-                        </div>
-                        <span class="material-symbols-outlined text-[17px] text-on-surface-variant/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                      </a>
+                  <button type="submit" class="mt-1 min-h-[44px] px-gutter-md bg-primary text-on-primary hover:bg-primary/90 rounded-md font-body text-label-lg font-semibold transition-colors duration-200 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-brand focus-visible:ring-offset-2">
+                    যাচাই করুন
+                  </button>
+                </form>
+
+                <div id="bin-result" hidden class="p-gutter-sm rounded-md border border-primary/25 bg-surface font-body text-body-sm text-on-surface leading-relaxed"></div>
+              </div>
+
+              <!-- Bottom: Organized Guidance Area -->
+              <div class="border-t border-outline-variant pt-gutter-md flex flex-col gap-2">
+                <span class="font-body text-label-md font-semibold text-on-surface">যাচাই ও নির্দেশিকা</span>
+                <div class="divide-y divide-outline-variant/80 flex flex-col">
+                  <div class="py-2 flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-[17px] text-primary mt-0.5 shrink-0" aria-hidden="true">rule</span>
+                    <div class="flex flex-col">
+                      <span class="font-body text-body-sm font-semibold text-on-surface">BIN যাচাইয়ের নিয়ম</span>
+                      <span class="font-body text-label-sm text-on-surface-variant">নতুন নিবন্ধনে ১৩ সংখ্যা ও পুরনো ই-বিআইএনে ৯ সংখ্যা ব্যবহার করুন।</span>
                     </div>
                   </div>
 
-                  <!-- Group 4: কর পরিশোধ -->
-                  <div class="flex flex-col gap-1.5">
-                    <h4 class="font-body text-label-md font-semibold text-primary pb-2 border-b border-outline-variant/80">কর পরিশোধ</h4>
-                    <a href="https://nbrepayment.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2 flex items-start justify-between gap-gutter-md rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      <div class="flex flex-col gap-0.5 min-w-0">
-                        <span class="font-body text-body-md font-semibold text-on-surface group-hover:text-primary group-hover:underline underline-offset-4 transition-colors duration-150">সোনালী ব্যাংক পেমেন্ট গেটওয়ে</span>
-                        <span class="font-body text-body-sm text-on-surface-variant leading-snug">অনলাইনে আয়কর, ভ্যাট ও শুল্ক সরাসরি পরিশোধ</span>
-                      </div>
-                      <span class="material-symbols-outlined text-[17px] text-on-surface-variant/70 group-hover:text-primary mt-0.5 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
-                    </a>
+                  <div class="py-2 flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-[17px] text-primary mt-0.5 shrink-0" aria-hidden="true">verified_user</span>
+                    <div class="flex flex-col">
+                      <span class="font-body text-body-sm font-semibold text-on-surface">নিরাপদ যাচাই নির্দেশনা</span>
+                      <span class="font-body text-label-sm text-on-surface-variant">এখানে কেবল ফরম্যাট পরীক্ষা হয়; প্রকৃত নিবন্ধন সরকারি ভ্যাট পোর্টালে যাচাইযোগ্য।</span>
+                    </div>
                   </div>
+
+                  <a href="#tax-info" class="group py-2 flex items-center justify-between gap-2 hover:text-primary transition-colors">
+                    <span class="inline-flex items-center gap-2.5 font-body text-body-sm font-semibold text-on-surface group-hover:text-primary">
+                      <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">quiz</span>
+                      <span>সাধারণ জিজ্ঞাসা (FAQ)</span>
+                    </span>
+                    <span class="material-symbols-outlined text-[16px] text-primary/75 group-hover:text-primary transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                  </a>
+
+                  <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2 flex items-center justify-between gap-2 hover:text-primary transition-colors">
+                    <span class="inline-flex items-center gap-2.5 font-body text-body-sm font-semibold text-on-surface group-hover:text-primary">
+                      <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">support_agent</span>
+                      <span>BIN যাচাইয়ে সহায়তা (vat.gov.bd)</span>
+                    </span>
+                    <span class="material-symbols-outlined text-[16px] text-primary/75 group-hover:text-primary transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">open_in_new</span>
+                  </a>
                 </div>
               </div>
+            </aside>
+          </div>
+
+          <!-- Other e-Services Trigger Below Both Columns -->
+          <div class="mt-gutter-lg pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <button type="button" id="other-eservices-toggle" aria-expanded="false" aria-controls="other-eservices-view" class="group inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 bg-surface hover:bg-primary/10 border border-primary/30 hover:border-primary/60 rounded-md font-body text-label-lg font-semibold text-primary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">apps</span>
+              <span>অন্যান্য ই-সেবা</span>
+              <span class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <a href="#contact" class="inline-flex items-center gap-1.5 font-body text-body-sm font-medium text-on-surface-variant hover:text-primary transition-colors">
+              <span>হটলাইন ও নাগরিক যোগাযোগ</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- VIEW 2 (Expanded): Full-Width Six Additional Services (3-Column × 2-Row Grid) -->
+        <div id="other-eservices-view" hidden class="transition-opacity duration-200">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md mb-gutter-lg border-b border-outline-variant">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm font-semibold text-primary">সহায়ক অনলাইন পোর্টালসমূহ</span>
+              <h3 class="font-headline text-headline-sm text-on-surface">অন্যান্য ই-সেবা ডিরেক্টরি</h3>
             </div>
+
+            <button type="button" id="back-to-primary-services" class="group inline-flex items-center gap-2 min-h-[44px] px-4 py-2 bg-surface hover:bg-primary/10 border border-primary/30 hover:border-primary/60 rounded-md font-body text-label-lg font-semibold text-primary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 group-hover:-translate-x-0.5" aria-hidden="true">arrow_back</span>
+              <span>প্রধান সেবাগুলোতে ফিরে যান</span>
+            </button>
+          </div>
+
+          <!-- 3-Column × 2-Row Balanced Grid of Six Additional Services -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+            <!-- 1. e-TDS -->
+            <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">e-TDS</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">উৎসে কর ব্যবস্থাপনা</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>পোর্টালে যান</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- 2. e-Tax Service -->
+            <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">e-Tax Service</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">অনলাইন সহায়তা</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>পোর্টালে যান</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- 3. Return Verify / PSR -->
+            <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">Return Verify / PSR</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">রিটার্ন দাখিলের প্রমাণ যাচাই</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>যাচাই করুন</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- 4. e-Auction -->
+            <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">gavel</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">e-Auction</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">কাস্টমস নিলাম</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>পোর্টালে যান</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- 5. VAT Calculator -->
+            <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">VAT Calculator</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">ভ্যাট হিসাব</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>হিসাব করুন</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- 6. Learn VAT Online -->
+            <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group h-full bg-surface-container-lowest border border-outline-variant hover:border-primary/45 hover:bg-surface rounded-md p-gutter-lg flex flex-col justify-between gap-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-md bg-surface text-primary inline-flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-on-primary transition-colors duration-200">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+                </span>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h4 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-200">Learn VAT Online</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant leading-snug">ভ্যাট বিষয়ক অনলাইন শিক্ষা</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm font-semibold text-primary self-end">
+                <span>শিখুন</span>
+                <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
           </div>
         </div>
       </div>
@@ -931,7 +961,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Chairman -->
           <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant border-t-2 border-t-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md">
             <div class="flex items-start gap-gutter-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD60fGixK_K6aPidtveHCowG-yau9OXJLpN4KF59uj3d5XGw4Mhx7v9NSN6TXbUidGLeRPBI6DHqF27rwt61-PFts232Etp_UNf4a9wbMvT5WlCa5W9nHiN34jR_YZgr5jDNTrCYVab_oJiOMoxdJ-oiWTuB0vkDlbN5bFs7ZpYfo3rsssxryTZ7-pN_rZDGcKZ2D0uvLK9U6qDdwR4Us4h7cXaEMZfCUfbxt2MIYwukwG03Xq7GjNIiTg" alt="জাতীয় রাজস্ব বোর্ডের চেয়ারম্যান আহসান হাবিব" class="w-20 aspect-[4/5] object-cover object-top rounded border border-outline-variant shrink-0 bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD456L1QFMPXtCEGdAldNS7sDdAmh1FaLYiKMVJhZnKWybjsVZ-Xi7gYD-rfQPAzaHfnCCwrVaE1TpOpinqByCD5sLlqTTkKiutz_cEull42DlaoMn_pPZezDKM0fCEL8rTDO2xgZfDnFo24ELCbmeZUKFwB0W9kKwgT2IOxNDWvIHs4VxlR4rOT1iUE9BEG3feZgHDV0XiXD7NRW96mbU6d19uc0eYuDkXbk9WBJx3NFckDXT7thKOZM8" alt="জাতীয় রাজস্ব বোর্ডের চেয়ারম্যান আহসান হাবিব" class="w-20 aspect-[4/5] object-cover object-top rounded border border-outline-variant shrink-0 bg-surface-container-low">
               <div class="flex flex-col gap-gutter-xs">
                 <span class="inline-flex self-start px-gutter-sm py-0.5 bg-primary/10 text-primary rounded-sm font-body text-label-sm font-medium">চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড (NBR)</span>
                 <h3 class="font-title text-title-md text-on-surface">আহসান হাবিব</h3>
@@ -1404,7 +1434,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Left (6 cols): Official NBR YouTube Video + Info Below -->
           <div id="official-video" class="col-span-12 lg:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
             <div id="nbr-video-frame-desktop" class="relative w-full aspect-video rounded overflow-hidden border border-outline-variant bg-on-surface">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGCV_zoQPGW4mmWLNXo8GxHni3IqnUg_R1F1if1W8gEBBM1CdgHdbGVr3PJ8AgZb_vRrUqcQYjnuG-MTYHda90yO8yo_M2xaN2JkgneS-OXdAFTtcKFxIbr7IMqU0BgiM1feGy8z1no5-GVj2gFirpDOMgzPSOSV9kZHqCu_8NdansoHwAa_3_qkJ0Js_nBFx7Tp25rFBHiTeDaR18HvEHMonufWxHqBG0nMDmixsBQHeUVkRkONWKAQ" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-luminosity">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRMjK5rSaVjkDo3b230jfQmK5IsiNZ5O2QwH43oNMZMgh2oICh060wR_N2gqHrd6AXspF_8ZF-qKqr5R4sp5D2BHEJawumYb8F8j3z3ItWdgNkP7YsF_Iq1KHVYgXlQ1Wowx_Qvrwnj31okAVd0kHOXJK7PxS9m7USL1GFMXVi8U2jiE375FwiqrJ5Ia3ijpT6lolWAo3n9goT0_taBxt3froSaGhyKJxXmSfyhVSw5APutPYOL7UexA" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-luminosity">
               <img src="https://i.ytimg.com/vi/MBDcyua0dFA/hqdefault.jpg" alt="ট্যাক্স দিন, দেশকে এগিয়ে নিন — জাতীয় রাজস্ব বোর্ডের জনসচেতনতামূলক ভিডিও" class="relative z-[1] w-full h-full object-cover" onerror="this.style.display=&#39;none&#39;" loading="lazy">
               <button type="button" id="nbr-video-play-desktop" aria-label="ভিডিও চালান: ট্যাক্স দিন, দেশকে এগিয়ে নিন" class="absolute inset-0 z-[2] w-full h-full flex items-center justify-center bg-on-surface/10 hover:bg-on-surface/20 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
                 <span class="w-16 h-16 rounded-full bg-surface-container-lowest/95 text-primary shadow-md inline-flex items-center justify-center group-hover:scale-105 transition-transform">
@@ -1936,6 +1966,46 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
 
       audio.addEventListener('ended', () => setPlaying(false));
+    })();
+
+    // Section 03: Other e-Services View-Swap Interaction (60:40 <-> 3x2 Full-Width)
+    (function () {
+      const primaryView = document.getElementById('primary-services-view');
+      const otherView = document.getElementById('other-eservices-view');
+      const openBtn = document.getElementById('other-eservices-toggle');
+      const backBtn = document.getElementById('back-to-primary-services');
+      if (!primaryView || !otherView || !openBtn || !backBtn) return;
+
+      function showOtherServices() {
+        primaryView.classList.add('opacity-0');
+        setTimeout(() => {
+          primaryView.hidden = true;
+          otherView.hidden = false;
+          otherView.classList.add('opacity-0');
+          requestAnimationFrame(() => {
+            otherView.classList.remove('opacity-0');
+          });
+          openBtn.setAttribute('aria-expanded', 'true');
+          backBtn.focus();
+        }, 160);
+      }
+
+      function showPrimaryServices() {
+        otherView.classList.add('opacity-0');
+        setTimeout(() => {
+          otherView.hidden = true;
+          primaryView.hidden = false;
+          primaryView.classList.add('opacity-0');
+          requestAnimationFrame(() => {
+            primaryView.classList.remove('opacity-0');
+          });
+          openBtn.setAttribute('aria-expanded', 'false');
+          openBtn.focus();
+        }, 160);
+      }
+
+      openBtn.addEventListener('click', showOtherServices);
+      backBtn.addEventListener('click', showPrimaryServices);
     })();
   </script>
 
