@@ -538,36 +538,33 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </aside>
 
-            <!-- Compact Integrated Support Area (দ্রুত সহায়তা) -->
+            <!-- Compact Integrated BIN Help Section (বিআইএন যাচাইয়ে সহায়তা) -->
             <div class="bg-surface/65 border border-outline-variant rounded-md px-gutter-lg py-gutter-md flex flex-col">
-              <div class="flex items-center justify-between gap-2 pb-2 border-b border-outline-variant">
-                <h4 class="font-title text-title-md text-on-surface">দ্রুত সহায়তা</h4>
-                <a href="#tax-info" class="font-body text-label-sm font-semibold text-primary hover:underline">সচরাচর জিজ্ঞাসা</a>
-              </div>
+              <h4 class="font-title text-title-md text-on-surface pb-2 border-b border-outline-variant">বিআইএন যাচাইয়ে সহায়তা</h4>
 
               <div class="divide-y divide-outline-variant/80 flex flex-col">
-                <a href="tel:09643717171" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
                   <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">support_agent</span>
-                    <span>ই-রিটার্ন সহায়তা</span>
+                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">menu_book</span>
+                    <span>BIN ও eBIN সম্পর্কিত নির্দেশিকা</span>
                   </span>
-                  <span class="font-mono text-label-md font-semibold text-primary tabular-nums">09643717171</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">open_in_new</span>
                 </a>
 
-                <a href="tel:16555" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
                   <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">call</span>
-                    <span>ভ্যাট সহায়তা</span>
+                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">storefront</span>
+                    <span>ভ্যাট নিবন্ধন ও অনলাইন সেবা</span>
                   </span>
-                  <span class="font-mono text-label-md font-semibold text-primary tabular-nums">16555</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">open_in_new</span>
                 </a>
 
-                <a href="tel:333" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                <a href="#tax-info" class="group py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
                   <span class="inline-flex items-center gap-2 font-body text-body-sm font-medium text-on-surface group-hover:text-primary">
-                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">info</span>
-                    <span>জাতীয় তথ্য ও কর সেবা</span>
+                    <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">help_outline</span>
+                    <span>NBR-এর FAQ ও যোগাযোগ</span>
                   </span>
-                  <span class="font-mono text-label-md font-semibold text-primary tabular-nums">333</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary/70 group-hover:text-primary shrink-0 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
                 </a>
               </div>
             </div>
@@ -1820,7 +1817,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
         clearValidation();
         result.hidden = false;
-        result.innerHTML = `<span class="font-mono font-semibold text-primary">${val}</span> (${digits}-ডিজিট) ফরম্যাটটি সঠিক। অফিশিয়াল যাচাইয়ের জন্য <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">ভ্যাট পোর্টালে (vat.gov.bd)</a> অনুসন্ধান করুন।`;
+        result.innerHTML = `<span class="font-mono font-semibold text-primary">${val}</span> — নম্বরের ফরম্যাট সঠিক। প্রকৃত নিবন্ধন তথ্য যাচাই করতে <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">সরকারি ভ্যাট পোর্টালে</a> যান।`;
       });
 
       updateCounter();
