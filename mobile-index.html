@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <article class="bg-surface-container-lowest border border-outline-variant border-t-2 border-t-primary rounded-xl p-4 flex items-stretch gap-3.5 shadow-sm">
           <div class="w-20 aspect-[4/5] rounded-lg border border-outline-variant overflow-hidden shrink-0 bg-surface-container-lowest self-center">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOMKyXsH75eB7apy5H0NrNAJbiBNeUqo6V1KTzZ6YkiznMZlfwBnm07OcPhjX4HIxnIcsyKuWYU8AXGOMX0JvNA2YOp-g1mBySGV9_0T_KogDGoUfzGzso1Jx9C1qoE6W5scsoUo8Bn6c5izHqRIy_M-b69mSxDwX7eytXuFjvEChLugMENuyayd0uC8mM3DppiJwW72j6W8oirroMRiFbRu4LprxXg-YZ-crV9bGGHsgJ5htvC_1oFzY" alt="আহসান হাবিব" class="w-full h-full object-cover object-top">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2R3Z4wSozwP3BeUEbVdF5JaftQhWaASuSe2vnEzpjYJ8CsAUcDhRdVBs-L-rgFJ9u7wufyoEHBwqJTErdCK775N-UlZywh3Z4N3K01GgiZOpu7QggcKqkeiUhdyZd7Xgb_oLtSTjX0qH6U9vhXGvrIy8DmdNQ5sOMOseBp_x25RImJuZ3J4N4Eqq9aVDNB9SXA29lRltFmJGFUWzAEwN7jeXOxVbov_R77YF6b3Maz0XwNO59LipwWJY" alt="আহসান হাবিব" class="w-full h-full object-cover object-top">
           </div>
           <div class="flex flex-col justify-between gap-2 flex-1 min-w-0">
             <div class="flex flex-col gap-0.5">
@@ -935,7 +935,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- 10. Official Public Awareness Video -->
     <section id="official-video-m" class="px-gutter-md py-6 bg-surface-container-lowest border-b border-outline-variant flex flex-col gap-3.5">
-      <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text leading-snug tracking-tight">ট্যাক্স দিন, দেশকে এগিয়ে নিন</h2>
+      <div class="flex flex-col gap-1">
+        <span class="font-body text-label-sm font-semibold text-primary">অফিশিয়াল ভিডিও</span>
+        <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text leading-snug tracking-tight">ট্যাক্স দিন, দেশকে এগিয়ে নিন</h2>
+      </div>
 
       <div id="nbr-video-frame-mobile" class="relative w-full aspect-video rounded-xl overflow-hidden border border-outline-variant shadow-sm bg-dark-text/90">
         <img src="https://i.ytimg.com/vi/MBDcyua0dFA/hqdefault.jpg" alt="ট্যাক্স দিন, দেশকে এগিয়ে নিন — জাতীয় রাজস্ব বোর্ডের জনসচেতনতামূলক ভিডিও" class="w-full h-full object-cover" loading="lazy">
@@ -946,17 +949,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
 
-      <div class="flex flex-col gap-2">
+      <div class="flex flex-col gap-3">
         <p class="font-body text-body-sm text-on-surface-variant leading-relaxed text-pretty">
           আমরা ট্যাক্স দেই বলেই সরকার জনগণের জন্য শিক্ষা, স্বাস্থ্য, যোগাযোগ, জাতীয় নিরাপত্তা এবং সামাজিক নিরাপত্তা সেবাগুলো প্রদান করতে পারে। তাই দায়িত্বশীল নাগরিক হিসেবে নিয়মিত ট্যাক্স দিন, সরকারকে সহায়তা করে দেশকে এগিয়ে নিন।
         </p>
-        <div class="flex items-center justify-between gap-2 pt-0.5">
-          <a href="https://www.youtube.com/@nbr.bangladesh/videos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-11 font-body text-label-sm text-primary font-medium hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">smart_display</span>
-            <span>অফিশিয়াল YouTube চ্যানেলে সকল ভিডিও দেখুন</span>
-            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
-          </a>
-        </div>
+        <a href="https://www.youtube.com/@nbr.bangladesh/videos" target="_blank" rel="noopener noreferrer" aria-label="জাতীয় রাজস্ব বোর্ডের অফিসিয়াল YouTube চ্যানেল — আরও ভিডিও দেখুন (নতুন ট্যাবে খুলবে)" class="group min-h-11 px-3 py-2.5 rounded-lg bg-light-green/70 border border-outline-variant hover:border-primary/45 hover:bg-light-green transition-colors flex items-center justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-md bg-surface-container-lowest border border-outline-variant text-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">smart_display</span>
+            </span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-body text-body-sm font-semibold text-dark-text leading-snug">জাতীয় রাজস্ব বোর্ডের অফিসিয়াল YouTube চ্যানেল</span>
+              <span class="font-body text-label-sm font-medium text-primary leading-snug">আরও ভিডিও দেখুন</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-primary shrink-0 group-hover:translate-x-0.5 transition-transform" aria-hidden="true">open_in_new</span>
+        </a>
       </div>
     </section>
   </main>
