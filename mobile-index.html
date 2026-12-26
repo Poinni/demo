@@ -746,52 +746,74 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-    <!-- 9. সহায়ক তথ্য ও গুরুত্বপূর্ণ লিংক (3 Accessible Accordions) -->
+    <!-- 9. সহায়ক তথ্য ও গুরুত্বপূর্ণ লিংক (3 Accessible Collapsed Accordions) -->
     <section id="resource-hub-m" class="px-gutter-md py-gutter-xl bg-surface border-b border-outline-variant">
       <div class="mb-gutter-md">
         <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text">সহায়ক তথ্য ও গুরুত্বপূর্ণ লিংক</h2>
-        <p class="font-body text-body-sm text-on-surface-variant mt-0.5">করদাতা তথ্য, আইন, বিধি, প্রকাশনা এবং প্রাতিষ্ঠানিক কাঠামো</p>
+        <p class="font-body text-body-sm text-on-surface-variant mt-0.5">করদাতা নির্দেশিকা, আইন, বিধি এবং প্রাতিষ্ঠানিক তথ্য</p>
       </div>
 
-      <div class="flex flex-col gap-gutter-sm">
+      <div class="flex flex-col gap-3">
         <!-- Accordion 1: করদাতা তথ্য ও FAQ -->
-        <details class="group bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden" open>
-          <summary class="flex items-center justify-between gap-2 px-gutter-md py-3.5 cursor-pointer list-none font-title text-title-md font-bold text-dark-text hover:text-primary">
-            <span class="inline-flex items-center gap-2">
-              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">menu_book</span>
-              <span>করদাতা তথ্য ও FAQ</span>
+        <details class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between gap-3 px-4 py-3.5 min-h-11 cursor-pointer list-none hover:bg-surface/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+              </span>
+              <span class="flex flex-col min-w-0">
+                <span class="font-title text-title-md font-bold text-dark-text leading-snug">করদাতা তথ্য ও FAQ</span>
+                <span class="font-body text-label-sm text-on-surface-variant truncate">নির্দেশিকা, এডিআর এবং সাধারণ জিজ্ঞাসা</span>
+              </span>
             </span>
-            <span class="material-symbols-outlined text-[20px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            <span class="material-symbols-outlined text-[20px] text-primary transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="px-gutter-md pb-gutter-md pt-1 border-t border-outline-variant flex flex-col gap-3">
-            <ul class="divide-y divide-outline-variant/70 font-body text-body-sm font-medium text-on-surface">
-              <li><a href="#ereturn-guide" class="py-2 flex items-center justify-between hover:text-primary"><span>ই-রিটার্ন দাখিলের নির্দেশিকা</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#bin-guide" class="py-2 flex items-center justify-between hover:text-primary"><span>বিআইএন ও ভ্যাট নিবন্ধন নির্দেশিকা</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#adr" class="py-2 flex items-center justify-between hover:text-primary"><span>বিকল্প বিরোধ নিষ্পত্তি (ADR)</span><span class="text-primary" aria-hidden="true">→</span></a></li>
+
+          <div class="px-4 pb-4 pt-1 border-t border-outline-variant/70">
+            <ul class="divide-y divide-outline-variant/60 font-body text-body-sm font-medium text-on-surface">
+              <li>
+                <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>ই-রিটার্ন দাখিলের নির্দেশিকা</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>বিআইএন ও ভ্যাট নিবন্ধন নির্দেশিকা</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/information-library/adr-content/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>বিকল্প বিরোধ নিষ্পত্তি (ADR)</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
             </ul>
-            <div class="pt-2 border-t border-outline-variant flex flex-col gap-2">
-              <span class="font-title text-label-md font-bold text-primary">সচরাচর জিজ্ঞাসা (FAQ)</span>
-              <div class="divide-y divide-outline-variant/70 bg-surface border border-outline-variant rounded px-3">
-                <details class="py-2">
-                  <summary class="cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-2">
+
+            <div class="pt-3 mt-1 border-t border-outline-variant/70">
+              <p class="font-title text-label-md font-bold text-primary mb-1">সচরাচর জিজ্ঞাসা (FAQ)</p>
+              <div class="divide-y divide-outline-variant/60">
+                <details class="group/faq">
+                  <summary class="min-h-11 py-2.5 cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-3 hover:text-primary">
                     <span>অনলাইনে ই-রিটার্ন দাখিলের জন্য কী কী প্রয়োজন?</span>
-                    <span class="text-primary text-label-sm shrink-0">+</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 group-open/faq:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
                   </summary>
-                  <p class="pt-1.5 font-body text-label-sm text-on-surface-variant leading-relaxed">১২-ডিজিট ই-টিআইএন এবং আপনার নামে নিবন্ধিত বায়োমেট্রিক মোবাইল নম্বর দিয়ে etaxnbr.gov.bd পোর্টালে নিবন্ধন করে সহজেই ই-রিটার্ন দাখিল করা যায়।</p>
+                  <p class="pb-3 font-body text-label-sm text-on-surface-variant leading-relaxed">১২-ডিজিট ই-টিআইএন এবং আপনার নামে নিবন্ধিত বায়োমেট্রিক মোবাইল নম্বর দিয়ে etaxnbr.gov.bd পোর্টালে নিবন্ধন করে সহজেই ই-রিটার্ন দাখিল করা যায়।</p>
                 </details>
-                <details class="py-2">
-                  <summary class="cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-2">
+                <details class="group/faq">
+                  <summary class="min-h-11 py-2.5 cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-3 hover:text-primary">
                     <span>১৩-ডিজিট বিআইএন (BIN) কীভাবে যাচাই করবেন?</span>
-                    <span class="text-primary text-label-sm shrink-0">+</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 group-open/faq:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
                   </summary>
-                  <p class="pt-1.5 font-body text-label-sm text-on-surface-variant leading-relaxed text-balance">ভ্যাট পোর্টালে প্রতিষ্ঠানের ১৩-ডিজিট অথবা ৯-ডিজিট বিআইএন নম্বর লিখে তাৎক্ষণিকভাবে নিবন্ধন যাচাই করা যায়।</p>
+                  <p class="pb-3 font-body text-label-sm text-on-surface-variant leading-relaxed text-balance">ভ্যাট পোর্টালে প্রতিষ্ঠানের ১৩-ডিজিট অথবা ৯-ডিজিট বিআইএন নম্বর লিখে তাৎক্ষণিকভাবে নিবন্ধন যাচাই করা যায়।</p>
                 </details>
-                <details class="py-2">
-                  <summary class="cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-2">
+                <details class="group/faq">
+                  <summary class="min-h-11 py-2.5 cursor-pointer list-none font-body text-body-sm font-semibold text-dark-text flex items-center justify-between gap-3 hover:text-primary">
                     <span>রিটার্ন দাখিলের প্রমাণক (PSR) কোথা থেকে ডাউনলোড করা যায়?</span>
-                    <span class="text-primary text-label-sm shrink-0">+</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary transition-transform duration-200 group-open/faq:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
                   </summary>
-                  <p class="pt-1.5 font-body text-label-sm text-on-surface-variant leading-relaxed">ই-রিটার্ন দাখিল সম্পন্ন হওয়ার পরপরই পোর্টালের ড্যাশবোর্ড থেকে তাৎক্ষণিকভাবে PSR সনদ ও প্রাপ্তিস্বীকার ডাউনলোড করা যায়।</p>
+                  <p class="pb-3 font-body text-label-sm text-on-surface-variant leading-relaxed">ই-রিটার্ন দাখিল সম্পন্ন হওয়ার পরপরই পোর্টালের ড্যাশবোর্ড থেকে তাৎক্ষণিকভাবে PSR সনদ ও প্রাপ্তিস্বীকার ডাউনলোড করা যায়।</p>
                 </details>
               </div>
             </div>
@@ -799,52 +821,111 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </details>
 
         <!-- Accordion 2: আইন, বিধি ও প্রকাশনা -->
-        <details class="group bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
-          <summary class="flex items-center justify-between gap-2 px-gutter-md py-3.5 cursor-pointer list-none font-title text-title-md font-bold text-dark-text hover:text-primary">
-            <span class="inline-flex items-center gap-2">
-              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">balance</span>
-              <span>আইন, বিধি ও প্রকাশনা</span>
+        <details class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between gap-3 px-4 py-3.5 min-h-11 cursor-pointer list-none hover:bg-surface/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">balance</span>
+              </span>
+              <span class="flex flex-col min-w-0">
+                <span class="font-title text-title-md font-bold text-dark-text leading-snug">আইন, বিধি ও প্রকাশনা</span>
+                <span class="font-body text-label-sm text-on-surface-variant truncate">আয়কর, ভ্যাট, কাস্টমস আইন, এসআরও ও ফরম</span>
+              </span>
             </span>
-            <span class="material-symbols-outlined text-[20px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            <span class="material-symbols-outlined text-[20px] text-primary transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="px-gutter-md pb-gutter-md pt-1 border-t border-outline-variant">
-            <ul class="divide-y divide-outline-variant/70 font-body text-body-sm font-medium text-on-surface">
-              <li><a href="#acts" class="py-2 flex items-center justify-between hover:text-primary"><span>আয়কর আইন ২০২৩ ও অর্থ আইন</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#vat-acts" class="py-2 flex items-center justify-between hover:text-primary"><span>ভ্যাট ও সম্পূরক শুল্ক আইন এবং বিধিমালা</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#customs-acts" class="py-2 flex items-center justify-between hover:text-primary"><span>কাস্টমস আইন ও ব্যাগেজ রুলস</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#sro-tax" class="py-2 flex items-center justify-between hover:text-primary"><span>বিধি, এসআরও (SRO) ও সাধারণ আদেশ</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#forms-tax" class="py-2 flex items-center justify-between hover:text-primary"><span>আয়কর ও মূসক ফরম ডাউনলোড</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#budget" class="py-2 flex items-center justify-between hover:text-primary"><span>বাজেট ও রাজস্ব পরিসংখ্যান</span><span class="text-primary" aria-hidden="true">→</span></a></li>
+
+          <div class="px-4 pb-3 pt-1 border-t border-outline-variant/70">
+            <ul class="divide-y divide-outline-variant/60 font-body text-body-sm font-medium text-on-surface">
+              <li>
+                <a href="https://nbr.gov.bd/regulations/acts/income-tax-acts/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>আয়কর আইন ২০২৩ ও অর্থ আইন</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/regulations/acts/vat-acts/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>ভ্যাট ও সম্পূরক শুল্ক আইন এবং বিধিমালা</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/information-library/baggage-rules/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>কাস্টমস আইন ও ব্যাগেজ রুলস</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/regulations/sros/income-tax-sros/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>বিধি, এসআরও (SRO) ও সাধারণ আদেশ</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/form/income-tax/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>আয়কর ও মূসক ফরম ডাউনলোড</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/budget/budget/ban" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>বাজেট ও রাজস্ব পরিসংখ্যান</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
             </ul>
           </div>
         </details>
 
         <!-- Accordion 3: প্রাতিষ্ঠানিক তথ্য ও সুশাসন -->
-        <details class="group bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
-          <summary class="flex items-center justify-between gap-2 px-gutter-md py-3.5 cursor-pointer list-none font-title text-title-md font-bold text-dark-text hover:text-primary">
-            <span class="inline-flex items-center gap-2">
-              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">account_balance</span>
-              <span>প্রাতিষ্ঠানিক তথ্য ও সুশাসন</span>
+        <details class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between gap-3 px-4 py-3.5 min-h-11 cursor-pointer list-none hover:bg-surface/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+              </span>
+              <span class="flex flex-col min-w-0">
+                <span class="font-title text-title-md font-bold text-dark-text leading-snug">প্রাতিষ্ঠানিক তথ্য ও সুশাসন</span>
+                <span class="font-body text-label-sm text-on-surface-variant truncate">সিটিজেন চার্টার, শুদ্ধাচার, তথ্য অধিকার</span>
+              </span>
             </span>
-            <span class="material-symbols-outlined text-[20px] text-primary transition-transform group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            <span class="material-symbols-outlined text-[20px] text-primary transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="px-gutter-md pb-gutter-md pt-1 border-t border-outline-variant flex flex-col gap-3">
-            <ul class="divide-y divide-outline-variant/70 font-body text-body-sm font-medium text-on-surface">
-              <li><a href="#vision" class="py-2 flex items-center justify-between hover:text-primary"><span>ভিশন, মিশন ও সাংগঠনিক কাঠামো</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#charter" class="py-2 flex items-center justify-between hover:text-primary"><span>সেবা প্রদান প্রতিশ্রুতি (সিটিজেন চার্টার)</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#nis-plan" class="py-2 flex items-center justify-between hover:text-primary"><span>জাতীয় শুদ্ধাচার কৌশল (NIS) ও এপিএ (APA)</span><span class="text-primary" aria-hidden="true">→</span></a></li>
-              <li><a href="#rti" class="py-2 flex items-center justify-between hover:text-primary"><span>তথ্য অধিকার (RTI) ও অভিযোগ প্রতিকার (GRS)</span><span class="text-primary" aria-hidden="true">→</span></a></li>
+
+          <div class="px-4 pb-4 pt-1 border-t border-outline-variant/70">
+            <ul class="divide-y divide-outline-variant/60 font-body text-body-sm font-medium text-on-surface">
+              <li class="min-h-11 py-2.5 flex items-center justify-between gap-3">
+                <span>ভিশন, মিশন ও সাংগঠনিক কাঠামো</span>
+                <span class="font-label text-label-sm text-on-surface-variant shrink-0">তথ্য সংরক্ষিত</span>
+              </li>
+              <li>
+                <a href="https://nbr.gov.bd/information-library/cconbr/eng" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>সেবা প্রদান প্রতিশ্রুতি (সিটিজেন চার্টার)</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
+              <li class="min-h-11 py-2.5 flex items-center justify-between gap-3">
+                <span>জাতীয় শুদ্ধাচার কৌশল (NIS) ও এপিএ (APA)</span>
+                <span class="font-label text-label-sm text-on-surface-variant shrink-0">তথ্য সংরক্ষিত</span>
+              </li>
+              <li>
+                <a href="https://grs.gov.bd/" target="_blank" rel="noopener noreferrer" class="min-h-11 py-2.5 flex items-center justify-between gap-3 hover:text-primary transition-colors">
+                  <span>তথ্য অধিকার (RTI) ও অভিযোগ প্রতিকার (GRS)</span>
+                  <span class="material-symbols-outlined text-[16px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </li>
             </ul>
-            <div class="bg-surface border border-dashed border-outline-variant rounded p-3 flex flex-col gap-1.5">
-              <span class="font-title text-label-md font-bold text-dark-text">কর্মকর্তা-কর্মচারীদের অভ্যন্তরীণ ই-সেবা</span>
-              <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-body text-label-sm font-semibold text-primary">
-                <a href="#dnothi" class="hover:underline">ডি-নথি (D-Nothi)</a>
-                <span class="text-outline-variant" aria-hidden="true">·</span>
-                <a href="#pmis" class="hover:underline">PMIS</a>
-                <span class="text-outline-variant" aria-hidden="true">·</span>
-                <a href="#erequisition" class="hover:underline">ই-রিকুইজিশন</a>
-                <span class="text-outline-variant" aria-hidden="true">·</span>
-                <a href="#webmail-portal" class="hover:underline">ওয়েবমেইল</a>
+
+            <div class="pt-3 mt-1 border-t border-outline-variant/70">
+              <p class="font-title text-label-sm font-semibold text-on-surface-variant mb-2">কর্মকর্তা-কর্মচারীদের অভ্যন্তরীণ ই-সেবা</p>
+              <div class="flex flex-wrap items-center gap-2 font-body text-label-sm">
+                <a href="https://d.nothi.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 min-h-9 px-2.5 rounded-md bg-surface text-primary font-semibold hover:underline">
+                  <span>ডি-নথি (D-Nothi)</span>
+                  <span class="material-symbols-outlined text-[13px]" aria-hidden="true">open_in_new</span>
+                </a>
+                <span class="inline-flex items-center min-h-9 px-2.5 rounded-md bg-surface text-on-surface-variant">PMIS</span>
+                <span class="inline-flex items-center min-h-9 px-2.5 rounded-md bg-surface text-on-surface-variant">ই-রিকুইজিশন</span>
+                <span class="inline-flex items-center min-h-9 px-2.5 rounded-md bg-surface text-on-surface-variant">ওয়েবমেইল</span>
               </div>
             </div>
           </div>
