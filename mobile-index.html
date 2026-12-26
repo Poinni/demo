@@ -170,7 +170,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <nav id="mobile-nav-drawer" aria-label="মোবাইল নেভিগেশন" hidden class="bg-surface-container-lowest border-t border-outline-variant px-gutter-md py-gutter-sm flex flex-col gap-gutter-xs">
       <a href="#e-services-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">প্রধান ই-সেবাসমূহ</a>
       <a href="#notices-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">নোটিশ বোর্ড</a>
-      <a href="#audience-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">আপনার ধরন অনুযায়ী সেবা</a>
       <a href="#leadership-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">নেতৃত্ব</a>
       <a href="#contact-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">জরুরি হটলাইন ও সহায়তা</a>
       <a href="#resource-hub-m" class="min-h-[44px] flex items-center px-gutter-sm font-body text-body-md font-semibold text-on-surface hover:bg-primary-container rounded">সহায়ক তথ্য ও লিংক</a>
@@ -577,48 +576,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-    <!-- 6. আপনার ধরন অনুযায়ী সেবা (Compact Interactive 3-Tab Selector) -->
-    <section id="audience-m" class="px-gutter-md py-gutter-xl bg-surface-container-lowest border-b border-outline-variant">
-      <div class="mb-gutter-md">
-        <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text">আপনার ধরন অনুযায়ী সেবা</h2>
-        <p class="font-body text-body-sm text-on-surface-variant mt-0.5">ব্যক্তি, ব্যবসা বা আমদানি-রপ্তানি খাতের জন্য প্রাসঙ্গিক সেবা বেছে নিন।</p>
-      </div>
-
-      <div role="tablist" aria-label="করদাতার ধরন" class="grid grid-cols-3 gap-1 p-1 bg-surface border border-outline-variant rounded-md mb-gutter-sm">
-        <button type="button" role="tab" data-aud-tab="individual" aria-selected="true" class="aud-tab min-h-[40px] px-2 py-1.5 rounded bg-primary text-on-primary font-body text-label-sm font-semibold text-center leading-tight">ব্যক্তি করদাতা</button>
-        <button type="button" role="tab" data-aud-tab="business" aria-selected="false" class="aud-tab min-h-[40px] px-2 py-1.5 rounded text-on-surface-variant font-body text-label-sm font-medium text-center leading-tight">ব্যবসা ও ভ্যাট</button>
-        <button type="button" role="tab" data-aud-tab="trade" aria-selected="false" class="aud-tab min-h-[40px] px-2 py-1.5 rounded text-on-surface-variant font-body text-label-sm font-medium text-center leading-tight">আমদানি-রপ্তানি</button>
-      </div>
-
-      <div data-aud-panel="individual" class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-        <p class="font-body text-body-sm text-on-surface leading-relaxed">ব্যক্তি শ্রেণির করদাতাদের জন্য ই-টিআইএন নিবন্ধন, অনলাইন আয়কর রিটার্ন দাখিল এবং কর পরিশোধ সেবা।</p>
-        <div class="flex flex-col divide-y divide-outline-variant/70 font-body text-body-sm font-semibold">
-          <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>e-Return — অনলাইন রিটার্ন দাখিল</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://secure.incometax.gov.bd/TINHome" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>e-TIN নিবন্ধন ও সনদ</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://a-challan.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>a-Chalan — অনলাইন কর পরিশোধ</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-        </div>
-      </div>
-
-      <div data-aud-panel="business" hidden class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-        <p class="font-body text-body-sm text-on-surface leading-relaxed">ব্যবসা প্রতিষ্ঠানের জন্য ১৩-ডিজিট বিআইএন নিবন্ধন, মাসিক ভ্যাট রিটার্ন এবং উৎসে কর ব্যবস্থাপনা।</p>
-        <div class="flex flex-col divide-y divide-outline-variant/70 font-body text-body-sm font-semibold">
-          <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>e-VAT / eBIN নিবন্ধন ও রিটার্ন</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://etaxnbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>e-TDS — উৎসে কর ব্যবস্থাপনা</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://vat.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>VAT Calculator ও নির্দেশিকা</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-        </div>
-      </div>
-
-      <div data-aud-panel="trade" hidden class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-        <p class="font-body text-body-sm text-on-surface leading-relaxed">আমদানিকারক, রপ্তানিকারক ও আন্তর্জাতিক যাত্রীদের জন্য কাস্টমস শুল্কায়ন ও সিঙ্গেল উইন্ডো সেবা।</p>
-        <div class="flex flex-col divide-y divide-outline-variant/70 font-body text-body-sm font-semibold">
-          <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>Customs / ASYCUDA পোর্টাল</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://customs.gov.bd/" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>Bangladesh Single Window (BSW)</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-          <a href="https://nbr.gov.bd/information-library/baggage-rules/ban" target="_blank" rel="noopener noreferrer" class="py-2 flex items-center justify-between text-primary hover:underline"><span>যাত্রীদের ব্যাগেজ বিধিমালা</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. নেতৃত্ব (Two Stacked Horizontal Profile Cards) -->
+    <!-- 6. নেতৃত্ব (Two Stacked Horizontal Profile Cards) -->
     <section id="leadership-m" class="px-gutter-md py-gutter-xl bg-surface border-b border-outline-variant">
       <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text mb-gutter-md">নেতৃত্ব</h2>
       <div class="flex flex-col gap-gutter-md">
@@ -1006,27 +964,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           if (otherIcon) otherIcon.classList.toggle('rotate-180', next);
         });
       }
-
-      // Mobile Audience 3-Tab Selector
-      const audTabs = Array.from(document.querySelectorAll('[data-aud-tab]'));
-      const audPanels = Array.from(document.querySelectorAll('[data-aud-panel]'));
-      audTabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-          const target = tab.getAttribute('data-aud-tab');
-          audTabs.forEach((t) => {
-            const active = t === tab;
-            t.setAttribute('aria-selected', String(active));
-            t.classList.toggle('bg-primary', active);
-            t.classList.toggle('text-on-primary', active);
-            t.classList.toggle('font-semibold', active);
-            t.classList.toggle('text-on-surface-variant', !active);
-            t.classList.toggle('font-medium', !active);
-          });
-          audPanels.forEach((p) => {
-            p.hidden = p.getAttribute('data-aud-panel') !== target;
-          });
-        });
-      });
 
       // Click-to-Play Official NBR YouTube Video (no autoplay on page load)
       const mVideoFrame = document.getElementById('nbr-video-frame-mobile');
