@@ -934,29 +934,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </section>
 
     <!-- 10. Official Public Awareness Video -->
-    <section id="official-video-m" class="px-gutter-md py-gutter-xl bg-campaign-band border-b border-outline-variant flex flex-col gap-gutter-md">
-      <div id="nbr-video-frame-mobile" class="relative w-full aspect-video rounded-2xl overflow-hidden border border-outline-variant shadow-sm bg-on-surface">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5xG7M-zV-NbQ7HlRZWa7Z7JlJR1zbQzrwex1FKH4j2vzOSfaS0OQAks3GNk6xv958H_0rV_cSIL7m10IJMKW7DIk9F9Ri5tF_-jrEtr0tkteO6NY_SiNuXWUedT13Fd0iuJzLPI5b8SGfXSirQP91zNic8Rvo3teNtE4GEKk-JYjRCFWTxQVGd7LhyU5JETpe6ap1xEMU40572OfJYyTQtAeQQygxjMaD1TGREGG5pp0lwAPN32kO6w" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-luminosity">
-        <img src="https://i.ytimg.com/vi/MBDcyua0dFA/hqdefault.jpg" alt="ট্যাক্স দিন, দেশকে এগিয়ে নিন — জাতীয় রাজস্ব বোর্ডের জনসচেতনতামূলক ভিডিও" class="relative z-[1] w-full h-full object-cover" onerror="this.style.display=&#39;none&#39;" loading="lazy">
-        <button type="button" id="nbr-video-play-mobile" aria-label="ভিডিও চালান: ট্যাক্স দিন, দেশকে এগিয়ে নিন" class="absolute inset-0 z-[2] w-full h-full flex items-center justify-center bg-on-surface/15 hover:bg-on-surface/25 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
-          <span class="w-[52px] h-[52px] rounded-full bg-surface-container-lowest text-primary shadow-md inline-flex items-center justify-center">
-            <span class="material-symbols-outlined text-[28px] ml-0.5" aria-hidden="true">play_arrow</span>
+    <section id="official-video-m" class="px-gutter-md py-6 bg-surface-container-lowest border-b border-outline-variant flex flex-col gap-3.5">
+      <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text leading-snug tracking-tight">ট্যাক্স দিন, দেশকে এগিয়ে নিন</h2>
+
+      <div id="nbr-video-frame-mobile" class="relative w-full aspect-video rounded-xl overflow-hidden border border-outline-variant shadow-sm bg-dark-text/90">
+        <img src="https://i.ytimg.com/vi/MBDcyua0dFA/hqdefault.jpg" alt="ট্যাক্স দিন, দেশকে এগিয়ে নিন — জাতীয় রাজস্ব বোর্ডের জনসচেতনতামূলক ভিডিও" class="w-full h-full object-cover" loading="lazy">
+        <button type="button" id="nbr-video-play-mobile" aria-label="ভিডিও চালান: ট্যাক্স দিন, দেশকে এগিয়ে নিন" class="group absolute inset-0 w-full h-full flex items-center justify-center bg-dark-text/20 hover:bg-dark-text/30 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+          <span class="w-14 h-14 rounded-full bg-surface-container-lowest/95 text-primary shadow-md ring-1 ring-primary/15 inline-flex items-center justify-center group-hover:scale-105 transition-transform">
+            <span class="material-symbols-outlined text-[30px] ml-0.5" aria-hidden="true">play_arrow</span>
           </span>
         </button>
       </div>
-      <div class="flex flex-col gap-2.5">
-        <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text leading-snug tracking-tight">ট্যাক্স দিন, দেশকে এগিয়ে নিন</h2>
+
+      <div class="flex flex-col gap-2">
         <p class="font-body text-body-sm text-on-surface-variant leading-relaxed text-pretty">
           আমরা ট্যাক্স দেই বলেই সরকার জনগণের জন্য শিক্ষা, স্বাস্থ্য, যোগাযোগ, জাতীয় নিরাপত্তা এবং সামাজিক নিরাপত্তা সেবাগুলো প্রদান করতে পারে। তাই দায়িত্বশীল নাগরিক হিসেবে নিয়মিত ট্যাক্স দিন, সরকারকে সহায়তা করে দেশকে এগিয়ে নিন।
         </p>
-        <div class="flex flex-wrap items-center gap-gutter-md pt-1">
-          <a href="https://www.youtube.com/watch?v=MBDcyua0dFA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-[44px] px-4 bg-primary text-on-primary rounded-md font-body text-label-md font-semibold hover:bg-secondary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
-            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_circle</span>
-            <span>YouTube-এ দেখুন</span>
-          </a>
-          <a href="https://www.youtube.com/@nbr.bangladesh/videos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 min-h-[44px] font-body text-label-md text-primary font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
-            <span>সকল ভিডিও দেখুন</span>
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+        <div class="flex items-center justify-between gap-2 pt-0.5">
+          <a href="https://www.youtube.com/@nbr.bangladesh/videos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-11 font-body text-label-sm text-primary font-medium hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">smart_display</span>
+            <span>অফিশিয়াল YouTube চ্যানেলে সকল ভিডিও দেখুন</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
           </a>
         </div>
       </div>
