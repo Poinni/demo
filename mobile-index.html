@@ -631,26 +631,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </section>
 
     <!-- 8. জরুরি হটলাইন ও নাগরিক সহায়তা -->
-    <section id="contact-m" class="px-gutter-md py-gutter-xl bg-surface-container-lowest border-b border-outline-variant flex flex-col gap-gutter-md">
-      <div>
+    <section id="contact-m" class="px-gutter-md py-gutter-xl bg-surface-container-lowest border-b border-outline-variant">
+      <div class="mb-5">
         <h2 class="font-headline text-headline-lg-mobile font-bold text-dark-text">নাগরিক সহায়তা</h2>
         <p class="font-body text-body-sm text-on-surface-variant mt-0.5">জরুরি হটলাইন, অনলাইন অভিযোগ প্রতিকার এবং প্রধান কার্যালয়ের অবস্থান।</p>
       </div>
 
-      <div class="bg-surface border border-outline-variant border-t-2 border-t-primary rounded-xl p-4 flex flex-col gap-3.5">
-        <!-- Group 1: Emergency Hotlines -->
-        <div class="flex flex-col gap-2">
-          <div class="flex items-center gap-2">
-            <span class="w-7 h-7 rounded-md bg-surface-container-lowest border border-outline-variant text-primary inline-flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
-            </span>
-            <h3 class="font-title text-title-md font-bold text-dark-text">জরুরি হটলাইন</h3>
-          </div>
+      <div class="flex flex-col gap-5">
+        <!-- Zone A: জরুরি যোগাযোগ -->
+        <div>
+          <h3 class="font-title text-title-md font-bold text-dark-text mb-2.5">জরুরি যোগাযোগ</h3>
 
-          <!-- Primary Citizen Support Hotline -->
-          <a href="tel:09643717171" class="bg-surface-container-lowest border border-primary/35 hover:border-primary rounded-lg px-3 py-2.5 flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <!-- Primary Hotline Action -->
+          <a href="tel:09643717171" class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-lg bg-primary-container/60 border border-primary/25 hover:border-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary mb-2">
             <div class="flex items-center gap-2.5 min-w-0">
-              <span class="w-8 h-8 rounded-full bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[17px]" aria-hidden="true">call</span>
               </span>
               <div class="flex flex-col min-w-0">
@@ -661,87 +656,88 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="font-mono text-title-md font-bold text-primary tabular-nums shrink-0">09643717171</span>
           </a>
 
-          <!-- Remaining Hotlines -->
-          <ul class="bg-surface-container-lowest border border-outline-variant rounded-lg divide-y divide-outline-variant/60 font-body text-body-sm tabular-nums">
-            <li class="flex items-center justify-between gap-2 px-3 py-1">
+          <!-- Secondary Hotlines (Open Divider List) -->
+          <ul class="divide-y divide-outline-variant/70 font-body text-body-sm tabular-nums">
+            <li class="flex items-center justify-between gap-2 py-1">
               <span class="text-on-surface font-medium">উৎসে কর হটলাইন</span>
-              <a href="tel:09612282727" class="inline-flex items-center gap-1.5 min-h-10 px-1.5 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
-                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+              <a href="tel:09612282727" class="inline-flex items-center gap-1.5 min-h-10 px-1 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+                <span class="material-symbols-outlined text-[15px] text-primary/80" aria-hidden="true">call</span>
                 <span>09612282727</span>
               </a>
             </li>
-            <li class="flex items-center justify-between gap-2 px-3 py-1">
+            <li class="flex items-center justify-between gap-2 py-1">
               <span class="text-on-surface font-medium">ভ্যাট অনলাইন</span>
-              <a href="tel:16555" class="inline-flex items-center gap-1.5 min-h-10 px-1.5 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
-                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+              <a href="tel:16555" class="inline-flex items-center gap-1.5 min-h-10 px-1 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+                <span class="material-symbols-outlined text-[15px] text-primary/80" aria-hidden="true">call</span>
                 <span>16555</span>
               </a>
             </li>
-            <li class="flex items-center justify-between gap-2 px-3 py-1">
+            <li class="flex items-center justify-between gap-2 py-1">
               <span class="text-on-surface font-medium">আয়কর (জাতীয় তথ্য সেবা)</span>
-              <a href="tel:333" class="inline-flex items-center gap-1.5 min-h-10 px-1.5 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
-                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+              <a href="tel:333" class="inline-flex items-center gap-1.5 min-h-10 px-1 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+                <span class="material-symbols-outlined text-[15px] text-primary/80" aria-hidden="true">call</span>
                 <span>333</span>
               </a>
             </li>
-            <li class="flex items-center justify-between gap-2 px-3 py-1">
+            <li class="flex items-center justify-between gap-2 py-1">
               <span class="text-on-surface font-medium">বাংলাদেশ সিঙ্গেল উইন্ডো (BSW)</span>
-              <a href="tel:16139" class="inline-flex items-center gap-1.5 min-h-10 px-1.5 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
-                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+              <a href="tel:16139" class="inline-flex items-center gap-1.5 min-h-10 px-1 font-mono text-body-sm font-semibold text-primary hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+                <span class="material-symbols-outlined text-[15px] text-primary/80" aria-hidden="true">call</span>
                 <span>16139</span>
               </a>
             </li>
           </ul>
         </div>
 
-        <!-- Group 2: Compact GRS -->
-        <div class="pt-3 border-t border-outline-variant">
-          <a href="https://grs.gov.bd/" target="_blank" rel="noopener noreferrer" class="bg-surface-container-lowest border border-outline-variant hover:border-primary/40 rounded-lg px-3 py-2.5 flex items-center justify-between gap-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-            <div class="flex items-center gap-2.5 min-w-0">
-              <span class="w-8 h-8 rounded-md bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-[17px]" aria-hidden="true">feedback</span>
-              </span>
+        <!-- Zone B: অনলাইন অভিযোগ ও সহায়তা -->
+        <div class="pt-5 border-t border-outline-variant">
+          <h3 class="font-title text-title-md font-bold text-dark-text mb-2">অনলাইন অভিযোগ ও সহায়তা</h3>
+          <a href="https://grs.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-lg bg-surface border border-outline-variant hover:border-primary/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">feedback</span>
               <div class="flex flex-col min-w-0">
                 <span class="font-body text-body-sm font-bold text-dark-text leading-snug">অভিযোগ প্রতিকার ব্যবস্থা (GRS)</span>
-                <span class="font-body text-label-md text-primary font-semibold leading-snug">অনলাইনে নাগরিক অভিযোগ দাখিল</span>
+                <span class="font-body text-label-sm text-on-surface-variant leading-snug">অনলাইনে নাগরিক অভিযোগ দাখিল ও নিষ্পত্তি</span>
               </div>
             </div>
-            <span class="material-symbols-outlined text-[17px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0" aria-hidden="true">open_in_new</span>
           </a>
         </div>
 
-        <!-- Group 3: NBR Address + Intentional Location Preview / Google Maps Embed -->
-        <div class="pt-3 border-t border-outline-variant flex flex-col gap-2.5">
-          <div class="flex items-start gap-2">
-            <span class="w-7 h-7 rounded-md bg-surface-container-lowest border border-outline-variant text-primary inline-flex items-center justify-center shrink-0 mt-0.5">
-              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
-            </span>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md font-bold text-dark-text">অফিসে আসবেন?</h3>
-              <p class="font-body text-label-sm text-on-surface-variant leading-relaxed mt-0.5">জাতীয় রাজস্ব বোর্ড (রাজস্ব ভবন), প্লট-এফ ১/এ, শেরেবাংলা নগর, আগারগাঁও, ঢাকা-১২০৭।</p>
-            </div>
-          </div>
+        <!-- Zone C: NBR প্রধান কার্যালয় -->
+        <div class="pt-5 border-t border-outline-variant">
+          <h3 class="font-title text-title-md font-bold text-dark-text">NBR প্রধান কার্যালয়</h3>
+          <p class="font-body text-body-sm text-on-surface-variant leading-relaxed mt-1">জাতীয় রাজস্ব বোর্ড (রাজস্ব ভবন), প্লট-এফ ১/এ, শেরেবাংলা নগর, আগারগাঁও, ঢাকা-১২০৭।</p>
 
-          <div class="relative w-full h-[168px] rounded-lg overflow-hidden border border-outline-variant bg-surface">
-            <!-- Clean Location-Preview Fallback (visible if map iframe cannot render) -->
-            <div class="absolute inset-0 z-0 flex flex-col items-center justify-center p-3 text-center pointer-events-none select-none">
-              <div class="bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 shadow-sm flex flex-col items-center gap-1 max-w-[260px]">
-                <span class="w-9 h-9 rounded-full bg-primary-container border border-primary/20 text-primary inline-flex items-center justify-center">
-                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+          <div class="mt-3 relative w-full h-[156px] rounded-lg overflow-hidden border border-outline-variant bg-surface">
+            <!-- Clean Architectural Map-Grid Fallback (visible if map iframe cannot render) -->
+            <div class="absolute inset-0 z-0 flex flex-col items-center justify-center pointer-events-none select-none">
+              <svg class="absolute inset-0 w-full h-full text-outline-variant/60" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="nbr-map-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="currentColor" stroke-width="0.75"></path>
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#nbr-map-grid)"></rect>
+                <path d="M0 98 Q 140 84, 390 108" fill="none" stroke="#CFE0CE" stroke-width="6"></path>
+                <path d="M178 0 L 194 156" fill="none" stroke="#CFE0CE" stroke-width="5"></path>
+              </svg>
+              <div class="relative z-10 flex flex-col items-center gap-1 px-3 text-center">
+                <span class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
                 </span>
-                <span class="font-title text-label-md font-bold text-dark-text leading-snug">National Board of Revenue (NBR)</span>
-                <span class="font-body text-label-sm text-on-surface-variant leading-tight">রাজস্ব ভবন, আগারগাঁও, ঢাকা-১২০৭</span>
+                <span class="font-title text-label-md font-bold text-dark-text bg-surface-container-lowest/90 px-2.5 py-0.5 rounded border border-outline-variant">রাজস্ব ভবন, আগারগাঁও, ঢাকা-১২০৭</span>
               </div>
             </div>
             <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2246.36272099741!2d90.371226!3d23.774793!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0b20b091d49%3A0x4855ce43647da223!2sNational%20Board%20of%20Revenue!5e1!3m2!1sen!2sbd!4v1798053691094!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="জাতীয় রাজস্ব বোর্ড (NBR) প্রধান কার্যালয় মানচিত্র" class="relative z-10 w-full h-full border-0"></iframe>
           </div>
 
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=National+Board+of+Revenue+Rajashwa+Bhaban+Agargaon+Dhaka+1207" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-10 px-3 py-1.5 rounded-md bg-surface-container-lowest border border-primary/35 font-body text-label-md text-primary font-semibold hover:bg-primary-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions</span>
+          <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=National+Board+of+Revenue+Rajashwa+Bhaban+Agargaon+Dhaka+1207" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-10 font-body text-label-md text-primary font-semibold hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[17px]" aria-hidden="true">directions</span>
               <span>Google Maps-এ দিকনির্দেশনা</span>
             </a>
-            <a href="https://nbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 min-h-10 font-body text-label-sm text-on-surface-variant hover:text-primary font-medium hover:underline">
+            <a href="https://nbr.gov.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 min-h-10 font-body text-label-sm text-on-surface-variant hover:text-primary font-medium hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
               <span>মাঠ পর্যায়ের অফিস ডিরেক্টরি</span>
               <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
             </a>
