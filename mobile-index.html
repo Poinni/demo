@@ -141,6 +141,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       .nbr-ticker-track { animation: none !important; width: auto; flex-wrap: wrap; gap: 0.5rem; }
       .nbr-ticker-dup { display: none !important; }
     }
+    .nbr-primary-gradient {
+      background: linear-gradient(135deg, #0FA10D 0%, #24B84A 52%, #45C96B 100%);
+    }
+    .nbr-primary-gradient:hover {
+      background: linear-gradient(135deg, #087F45 0%, #0FA10D 55%, #24B84A 100%);
+    }
+    html[data-high-contrast="true"] body {
+      background-color: #FFFFFF !important;
+      color: #0B140F !important;
+    }
+    html[data-high-contrast="true"] main,
+    html[data-high-contrast="true"] footer {
+      color: #0B140F !important;
+    }
+    html[data-high-contrast="true"] :is(.text-on-surface-variant, .text-on-light-green) {
+      color: #17251D !important;
+    }
+    html[data-high-contrast="true"] :is(.border-outline-variant) {
+      border-color: #66736A !important;
+    }
+    html[data-high-contrast="true"] :is(.text-primary) {
+      color: #066034 !important;
+    }
+    html[data-highlight-links="true"] main a,
+    html[data-highlight-links="true"] footer a {
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 3px !important;
+    }
+    #nbr-reading-guide-m {
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 36px;
+      pointer-events: none;
+      z-index: 45;
+      background: rgba(8, 127, 69, 0.08);
+      border-top: 1.5px solid rgba(8, 127, 69, 0.35);
+      border-bottom: 1.5px solid rgba(8, 127, 69, 0.35);
+      transform: translateY(-50%);
+    }
   </style>
 </head>
 <body id="top" class="bg-surface text-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -170,6 +211,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </a>
 
       <div class="flex items-center gap-1.5 shrink-0">
+        <button id="a11y-toggle-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি" title="অ্যাক্সেসিবিলিটি" aria-expanded="false" aria-controls="a11y-sheet-m" class="w-11 h-11 inline-flex items-center justify-center rounded-md border border-outline-variant text-primary hover:bg-light-green transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="7.5" r="1.25" fill="currentColor" stroke="none"></circle><path d="M7.5 11.5h9"></path><path d="M12 11.5v4.5"></path><path d="M9.5 19l2.5-3 2.5 3"></path></svg>
+        </button>
         <button type="button" class="min-h-11 px-2.5 rounded-md border border-outline-variant font-label text-label-sm font-medium text-on-surface hover:bg-light-green hover:text-primary transition-colors">EN</button>
         <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="নেভিগেশন মেনু খুলুন" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="w-11 h-11 inline-flex items-center justify-center rounded-md border border-outline-variant text-on-surface hover:bg-light-green hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
@@ -645,7 +689,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <article class="bg-surface-container-lowest border border-outline-variant border-t-2 border-t-primary rounded-xl p-4 flex items-stretch gap-3.5 shadow-[0_2px_10px_rgba(23,37,29,0.04)]">
           <div class="w-20 aspect-[4/5] rounded-lg border border-outline-variant overflow-hidden shrink-0 bg-surface-container-lowest self-center">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEip7nigqYvhCK_hOsGSHBoryGt0JAv4yGszOCLVLaezUYjni91RBmiceFVqtXDKJQmXeIDetAa_Uw6pkY-LIi2h1VudoBpxY-egIRk3du2wxHVD8mxo9nNjg2_WImW-4B1L4YHeKFUdSjdMgmwMiTUC0XGbKJBJ2tbVx8xSuvxW0G7UApIVbrc5robcY4z-zWqj8zHiP4o_ujOe-58hlGOUuZW86rp1jP5c4Gpqj5g2xZLuT0hBy2dvo" alt="আহসান হাবিব" class="w-full h-full object-cover object-top">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOJeapX2VXyX_KwA1D1mC6Jdum4bNblefSqvGrxawH_ZztnbkpWte-Jr5t2gVskXVuTOkULPMgtvyyjFlQ2PXVxN3SqSgADvaCect_23pAQCg7wL-wzAIOtDdp3XyqeIOi3zVCGC8Q_Cpxc5R2k4_5owE6AanHhMGiiqlnCf12aDhJ0aYlSQZuxGwiBiIOdywxvkAiK8QS5qYaFP8C9wcpEoPB2woPL__w-IP050xrxi9id8C51se7WSA" alt="আহসান হাবিব" class="w-full h-full object-cover object-top">
           </div>
           <div class="flex flex-col justify-between gap-2 flex-1 min-w-0">
             <div class="flex flex-col gap-0.5">
@@ -1048,16 +1092,77 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
       </div>
 
-      <!-- Subtle Copyright & Back to Top -->
-      <div class="pt-2.5 border-t border-outline-variant/70 flex items-center justify-between gap-2 font-body text-label-sm text-on-light-green">
+      <!-- Subtle Copyright -->
+      <div class="pt-2.5 border-t border-outline-variant/70 font-body text-label-sm text-on-light-green">
         <p class="min-w-0 leading-snug">স্বত্ব © ২০১১-২০২৬ জাতীয় রাজস্ব বোর্ড (NBR), বাংলাদেশ</p>
-        <a href="#top" aria-label="উপরে যান" class="min-h-11 inline-flex items-center gap-1 text-on-light-green hover:text-primary font-medium shrink-0 px-1.5 rounded transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="whitespace-nowrap">উপরে যান</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
-        </a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Accessibility Bottom Sheet -->
+  <div id="a11y-sheet-m" role="dialog" aria-modal="true" aria-label="অ্যাক্সেসিবিলিটি" hidden class="fixed inset-0 z-50 flex flex-col justify-end bg-dark-text/40">
+    <div class="bg-surface-container-lowest border-t border-outline-variant rounded-t-2xl shadow-[0_-8px_28px_rgba(23,37,29,0.16)] px-4 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] max-h-[751px] overflow-y-auto flex flex-col gap-3.5 text-on-surface" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+      <div class="w-10 h-1 rounded-full bg-outline-variant mx-auto" aria-hidden="true"></div>
+
+      <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-outline-variant">
+        <div class="flex items-center gap-2">
+          <span class="w-8 h-8 rounded-lg bg-light-green text-primary inline-flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="7.5" r="1.25" fill="currentColor" stroke="none"></circle><path d="M7.5 11.5h9"></path><path d="M12 11.5v4.5"></path><path d="M9.5 19l2.5-3 2.5 3"></path></svg>
+          </span>
+          <h2 class="font-headline text-title-md font-bold text-dark-text leading-snug">অ্যাক্সেসিবিলিটি</h2>
+        </div>
+        <button id="a11y-close-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি প্যানেল বন্ধ করুন" class="w-11 h-11 inline-flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface hover:text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Group 1: Font Size Controls -->
+      <div class="flex flex-col gap-2">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-body text-label-md font-semibold text-dark-text">লেখার আকার</span>
+          <span id="a11y-scale-badge-m" class="font-body text-label-sm font-semibold text-primary bg-light-green px-2.5 py-0.5 rounded-full">১০০% (স্বাভাবিক)</span>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <button id="a11y-font-dec-m" type="button" aria-label="লেখার আকার ছোট করুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-label text-label-lg font-bold text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A−</button>
+          <button id="a11y-font-inc-m" type="button" aria-label="লেখার আকার বড় করুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-label text-label-lg font-bold text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A+</button>
+          <button id="a11y-font-reset-m" type="button" aria-label="স্বাভাবিক আকারে ফিরুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-body text-label-md font-semibold text-on-surface-variant transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">রিসেট</button>
+        </div>
+        <div class="grid grid-cols-3 gap-2 pt-0.5" role="group" aria-label="লেখার আকারের স্তর">
+          <button type="button" data-a11y-level-m="100" aria-pressed="true" class="a11y-level-pill-m min-h-10 rounded-md border border-primary bg-primary text-on-primary font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১০০%</button>
+          <button type="button" data-a11y-level-m="110" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border border-outline-variant bg-surface text-on-surface-variant font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১১০%</button>
+          <button type="button" data-a11y-level-m="120" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border border-outline-variant bg-surface text-on-surface-variant font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১২০%</button>
+        </div>
+      </div>
+
+      <!-- Group 2: Display & Reading Aids -->
+      <div class="pt-2.5 border-t border-outline-variant flex flex-col gap-2">
+        <span class="font-body text-label-md font-semibold text-dark-text">প্রদর্শন ও পাঠ সহায়তা</span>
+
+        <button id="a11y-contrast-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium text-dark-text">উচ্চ বৈসাদৃশ্য (High Contrast)</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+
+        <button id="a11y-links-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium text-dark-text">লিংক হাইলাইট</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+
+        <button id="a11y-guide-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium text-dark-text">পঠন সহায়িকা (Reading Guide)</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reading Guide Bar (Hidden until toggled) -->
+  <div id="nbr-reading-guide-m" hidden aria-hidden="true"></div>
+
+  <!-- Floating Back to Top Button (Appears after scrolling) -->
+  <button id="floating-back-to-top-m" type="button" aria-label="উপরে যান" class="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 w-11 h-11 rounded-full nbr-primary-gradient text-on-primary shadow-[0_4px_14px_rgba(23,37,29,0.18)] inline-flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+  </button>
 
   <script>
     (function () {
@@ -1266,6 +1371,179 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
 
         setBinModeM('13');
+      }
+
+      // Mobile Accessibility Bottom Sheet, Content-Aware Font Scaling & Floating Back to Top
+      const toggleBtnM = document.getElementById('a11y-toggle-btn-m');
+      const sheetM = document.getElementById('a11y-sheet-m');
+      const closeBtnM = document.getElementById('a11y-close-btn-m');
+      const decBtnM = document.getElementById('a11y-font-dec-m');
+      const incBtnM = document.getElementById('a11y-font-inc-m');
+      const resetBtnM = document.getElementById('a11y-font-reset-m');
+      const scaleBadgeM = document.getElementById('a11y-scale-badge-m');
+      const levelPillsM = Array.from(document.querySelectorAll('.a11y-level-pill-m'));
+      const contrastBtnM = document.getElementById('a11y-contrast-toggle-m');
+      const linksBtnM = document.getElementById('a11y-links-toggle-m');
+      const guideBtnM = document.getElementById('a11y-guide-toggle-m');
+      const readingGuideM = document.getElementById('nbr-reading-guide-m');
+      const backToTopM = document.getElementById('floating-back-to-top-m');
+
+      const levelsM = [100, 110, 120];
+      const levelLabelsM = { 100: '১০০% (স্বাভাবিক)', 110: '১১০% (মাঝারি)', 120: '১২০% (বড়)' };
+      let currentLevelM = 100;
+      let scalableElsM = null;
+
+      function getScalableElementsM() {
+        if (scalableElsM) return scalableElsM;
+        const candidates = Array.from(document.querySelectorAll('main h1, main h2, main h3, main h4, main p, main a, main button, main label, main input, main li, main span, footer p, footer a, footer span'));
+        scalableElsM = candidates.filter((el) => {
+          if (el.closest('#a11y-sheet-m, #floating-back-to-top-m, svg, .sr-only')) return false;
+          if (el.tagName === 'INPUT') return true;
+          return Array.from(el.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim().length > 0);
+        });
+        scalableElsM.forEach((el) => {
+          el.dataset.nbrBaseFs = parseFloat(getComputedStyle(el).fontSize) || 14;
+        });
+        return scalableElsM;
+      }
+
+      function applyTextScaleM(level) {
+        currentLevelM = level;
+        document.documentElement.dataset.textScale = String(level);
+        const factor = level / 100;
+        const els = getScalableElementsM();
+        els.forEach((el) => {
+          if (level === 100) {
+            el.style.removeProperty('font-size');
+          } else {
+            const base = parseFloat(el.dataset.nbrBaseFs);
+            if (base) el.style.fontSize = (base * factor).toFixed(2) + 'px';
+          }
+        });
+        if (scaleBadgeM) scaleBadgeM.textContent = levelLabelsM[level] || (level + '%');
+        levelPillsM.forEach((pill) => {
+          const active = Number(pill.dataset.a11yLevelM) === level;
+          pill.setAttribute('aria-pressed', String(active));
+          pill.classList.toggle('bg-primary', active);
+          pill.classList.toggle('text-on-primary', active);
+          pill.classList.toggle('border-primary', active);
+          pill.classList.toggle('bg-surface', !active);
+          pill.classList.toggle('text-on-surface-variant', !active);
+          pill.classList.toggle('border-outline-variant', !active);
+        });
+      }
+
+      function setSwitchStateM(btn, checked) {
+        if (!btn) return;
+        btn.setAttribute('aria-checked', String(checked));
+        const track = btn.querySelector('.a11y-switch-track');
+        const thumb = btn.querySelector('.a11y-switch-thumb');
+        if (track) {
+          track.classList.toggle('bg-primary', checked);
+          track.classList.toggle('bg-outline-variant', !checked);
+        }
+        if (thumb) {
+          thumb.classList.toggle('translate-x-4', checked);
+        }
+      }
+
+      function setSheetOpenM(open) {
+        if (!sheetM || !toggleBtnM) return;
+        sheetM.hidden = !open;
+        toggleBtnM.setAttribute('aria-expanded', String(open));
+        if (open && closeBtnM) closeBtnM.focus();
+      }
+
+      if (toggleBtnM && sheetM) {
+        toggleBtnM.addEventListener('click', () => setSheetOpenM(sheetM.hidden));
+        if (closeBtnM) {
+          closeBtnM.addEventListener('click', () => {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          });
+        }
+        sheetM.addEventListener('click', (e) => {
+          if (e.target === sheetM) {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !sheetM.hidden) {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          }
+        });
+      }
+
+      if (decBtnM) {
+        decBtnM.addEventListener('click', () => {
+          const idx = levelsM.indexOf(currentLevelM);
+          if (idx > 0) applyTextScaleM(levelsM[idx - 1]);
+        });
+      }
+      if (incBtnM) {
+        incBtnM.addEventListener('click', () => {
+          const idx = levelsM.indexOf(currentLevelM);
+          if (idx < levelsM.length - 1) applyTextScaleM(levelsM[idx + 1]);
+        });
+      }
+      if (resetBtnM) {
+        resetBtnM.addEventListener('click', () => applyTextScaleM(100));
+      }
+      levelPillsM.forEach((pill) => {
+        pill.addEventListener('click', () => applyTextScaleM(Number(pill.dataset.a11yLevelM) || 100));
+      });
+
+      if (contrastBtnM) {
+        contrastBtnM.addEventListener('click', () => {
+          const next = document.documentElement.dataset.highContrast !== 'true';
+          document.documentElement.dataset.highContrast = String(next);
+          setSwitchStateM(contrastBtnM, next);
+        });
+      }
+
+      if (linksBtnM) {
+        linksBtnM.addEventListener('click', () => {
+          const next = document.documentElement.dataset.highlightLinks !== 'true';
+          document.documentElement.dataset.highlightLinks = String(next);
+          setSwitchStateM(linksBtnM, next);
+        });
+      }
+
+      let guideActiveM = false;
+      function moveGuideM(y) {
+        if (!guideActiveM || !readingGuideM) return;
+        readingGuideM.style.top = Math.max(20, Math.min(window.innerHeight - 20, y)) + 'px';
+      }
+      if (guideBtnM && readingGuideM) {
+        guideBtnM.addEventListener('click', () => {
+          guideActiveM = !guideActiveM;
+          readingGuideM.hidden = !guideActiveM;
+          setSwitchStateM(guideBtnM, guideActiveM);
+          if (guideActiveM) moveGuideM(window.innerHeight * 0.45);
+        });
+        window.addEventListener('touchstart', (e) => {
+          if (guideActiveM && e.touches[0]) moveGuideM(e.touches[0].clientY);
+        }, { passive: true });
+        window.addEventListener('touchmove', (e) => {
+          if (guideActiveM && e.touches[0]) moveGuideM(e.touches[0].clientY);
+        }, { passive: true });
+      }
+
+      if (backToTopM) {
+        const updateBackToTopM = () => {
+          const show = window.scrollY > 360;
+          backToTopM.classList.toggle('opacity-0', !show);
+          backToTopM.classList.toggle('pointer-events-none', !show);
+          backToTopM.classList.toggle('translate-y-3', !show);
+        };
+        window.addEventListener('scroll', updateBackToTopM, { passive: true });
+        updateBackToTopM();
+        backToTopM.addEventListener('click', () => {
+          const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+        });
       }
     })();
   </script>
