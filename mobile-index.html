@@ -170,6 +170,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       text-decoration-thickness: 2px !important;
       text-underline-offset: 3px !important;
     }
+    .nbr-a11y-fab {
+      background-color: #2877A8;
+      color: #F4F7F8;
+      border: 1px solid #D5E2E9;
+      box-shadow: 0 4px 12px rgba(23, 37, 29, 0.12);
+    }
+    .nbr-a11y-fab:hover {
+      background-color: #236B97;
+    }
+    .nbr-a11y-fab:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(40, 119, 168, 0.3), 0 4px 12px rgba(23, 37, 29, 0.12);
+    }
+    .nbr-btt-fab {
+      background-color: #087F45;
+      color: #F4F7F8;
+      border: 1px solid #DCE4DF;
+      box-shadow: 0 4px 12px rgba(23, 37, 29, 0.14);
+    }
+    .nbr-btt-fab:hover {
+      background-color: #075C35;
+    }
+    .nbr-a11y-panel {
+      background-color: #F5F7F5;
+      border-color: #DCE4DF;
+      color: #26352D;
+    }
+    .nbr-a11y-panel-inner {
+      background-color: #FFFFFF;
+      border-color: #DCE4DF;
+      color: #26352D;
+    }
+    .nbr-a11y-text-main { color: #26352D; }
+    .nbr-a11y-text-muted { color: #68766D; }
+    .nbr-a11y-divider { border-color: #DCE4DF; }
     #nbr-reading-guide-m {
       position: fixed;
       left: 0;
@@ -1098,17 +1133,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <!-- Mobile Accessibility Bottom Sheet -->
   <div id="a11y-sheet-m" role="dialog" aria-modal="true" aria-label="অ্যাক্সেসিবিলিটি" hidden class="fixed inset-0 z-50 flex flex-col justify-end bg-dark-text/40">
-    <div class="bg-surface-container-lowest border-t border-outline-variant rounded-t-2xl shadow-[0_-8px_28px_rgba(23,37,29,0.16)] px-4 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] max-h-[751px] overflow-y-auto flex flex-col gap-3.5 text-on-surface" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+    <div class="nbr-a11y-panel border-t rounded-t-2xl shadow-[0_-8px_28px_rgba(23,37,29,0.16)] px-4 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] max-h-[707px] overflow-y-auto flex flex-col gap-3.5" data-stitch-vh="max-h-[707px]===max-h-[80vh]">
       <div class="w-10 h-1 rounded-full bg-outline-variant mx-auto" aria-hidden="true"></div>
 
-      <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-outline-variant">
+      <div class="flex items-center justify-between gap-2 pb-2.5 border-b nbr-a11y-divider">
         <div class="flex items-center gap-2">
-          <span class="w-8 h-8 rounded-lg bg-light-green text-primary inline-flex items-center justify-center shrink-0">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="7.5" r="1.25" fill="currentColor" stroke="none"></circle><path d="M7.5 11.5h9"></path><path d="M12 11.5v4.5"></path><path d="M9.5 19l2.5-3 2.5 3"></path></svg>
+          <span class="w-8 h-8 rounded-lg bg-cat-vat/10 text-cat-vat inline-flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14.5" cy="5.2" r="1.8" fill="currentColor" stroke="none"></circle><path d="M6.8 9.8 9.6 7.1l2.9 2.4-3.7 1.7"></path><path d="M10.5 11.8h5.2v5.4"></path><path d="M12.2 12v4.3"></path><path d="M6.6 13.8a4.2 4.2 0 1 0 4.6 4.7"></path></svg>
           </span>
-          <h2 class="font-headline text-title-md font-bold text-dark-text leading-snug">অ্যাক্সেসিবিলিটি</h2>
+          <h2 class="font-headline text-title-md font-bold nbr-a11y-text-main leading-snug">অ্যাক্সেসিবিলিটি</h2>
         </div>
-        <button id="a11y-close-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি প্যানেল বন্ধ করুন" class="w-11 h-11 inline-flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface hover:text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <button id="a11y-close-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি প্যানেল বন্ধ করুন" class="w-11 h-11 inline-flex items-center justify-center rounded-lg nbr-a11y-text-muted hover:bg-surface-container-lowest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
         </button>
       </div>
@@ -1116,37 +1151,37 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Group 1: Font Size Controls -->
       <div class="flex flex-col gap-2">
         <div class="flex items-center justify-between gap-2">
-          <span class="font-body text-label-md font-semibold text-dark-text">লেখার আকার</span>
+          <span class="font-body text-label-md font-semibold nbr-a11y-text-main">লেখার আকার</span>
           <span id="a11y-scale-badge-m" class="font-body text-label-sm font-semibold text-primary bg-light-green px-2.5 py-0.5 rounded-full">১০০% (স্বাভাবিক)</span>
         </div>
         <div class="grid grid-cols-3 gap-2">
-          <button id="a11y-font-dec-m" type="button" aria-label="লেখার আকার ছোট করুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-label text-label-lg font-bold text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A−</button>
-          <button id="a11y-font-inc-m" type="button" aria-label="লেখার আকার বড় করুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-label text-label-lg font-bold text-dark-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A+</button>
-          <button id="a11y-font-reset-m" type="button" aria-label="স্বাভাবিক আকারে ফিরুন" class="min-h-11 px-3 rounded-lg border border-outline-variant bg-surface hover:border-primary hover:text-primary font-body text-label-md font-semibold text-on-surface-variant transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">রিসেট</button>
+          <button id="a11y-font-dec-m" type="button" aria-label="লেখার আকার ছোট করুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-label text-label-lg font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A−</button>
+          <button id="a11y-font-inc-m" type="button" aria-label="লেখার আকার বড় করুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-label text-label-lg font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A+</button>
+          <button id="a11y-font-reset-m" type="button" aria-label="স্বাভাবিক আকারে ফিরুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-body text-label-md font-semibold nbr-a11y-text-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">রিসেট</button>
         </div>
         <div class="grid grid-cols-3 gap-2 pt-0.5" role="group" aria-label="লেখার আকারের স্তর">
           <button type="button" data-a11y-level-m="100" aria-pressed="true" class="a11y-level-pill-m min-h-10 rounded-md border border-primary bg-primary text-on-primary font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১০০%</button>
-          <button type="button" data-a11y-level-m="110" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border border-outline-variant bg-surface text-on-surface-variant font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১১০%</button>
-          <button type="button" data-a11y-level-m="120" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border border-outline-variant bg-surface text-on-surface-variant font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১২০%</button>
+          <button type="button" data-a11y-level-m="110" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border nbr-a11y-panel-inner nbr-a11y-text-muted font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১১০%</button>
+          <button type="button" data-a11y-level-m="120" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border nbr-a11y-panel-inner nbr-a11y-text-muted font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১২০%</button>
         </div>
       </div>
 
       <!-- Group 2: Display & Reading Aids -->
-      <div class="pt-2.5 border-t border-outline-variant flex flex-col gap-2">
-        <span class="font-body text-label-md font-semibold text-dark-text">প্রদর্শন ও পাঠ সহায়তা</span>
+      <div class="pt-2.5 border-t nbr-a11y-divider flex flex-col gap-2">
+        <span class="font-body text-label-md font-semibold nbr-a11y-text-main">প্রদর্শন ও পাঠ সহায়তা</span>
 
-        <button id="a11y-contrast-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="font-body text-body-sm font-medium text-dark-text">উচ্চ বৈসাদৃশ্য (High Contrast)</span>
+        <button id="a11y-contrast-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">উচ্চ বৈসাদৃশ্য (High Contrast)</span>
           <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
         </button>
 
-        <button id="a11y-links-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="font-body text-body-sm font-medium text-dark-text">লিংক হাইলাইট</span>
+        <button id="a11y-links-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">লিংক হাইলাইট</span>
           <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
         </button>
 
-        <button id="a11y-guide-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border border-outline-variant bg-surface flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="font-body text-body-sm font-medium text-dark-text">পঠন সহায়িকা (Reading Guide)</span>
+        <button id="a11y-guide-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">পঠন সহায়িকা (Reading Guide)</span>
           <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
         </button>
       </div>
@@ -1156,16 +1191,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <!-- Reading Guide Bar (Hidden until toggled) -->
   <div id="nbr-reading-guide-m" hidden aria-hidden="true"></div>
 
-  <!-- Floating Accessibility Button (Right-Middle Edge, Distinct Blue Accent) -->
-  <button id="a11y-toggle-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি" title="অ্যাক্সেসিবিলিটি" aria-expanded="false" aria-controls="a11y-sheet-m" class="fixed right-0 top-1/2 -translate-y-1/2 z-40 min-w-[48px] min-h-[48px] pl-2.5 pr-2 py-2 rounded-l-xl bg-cat-vat hover:bg-cat-vat-text text-on-primary border border-r-0 border-on-primary/20 shadow-[-4px_4px_16px_rgba(29,90,130,0.26)] flex flex-col items-center justify-center gap-1 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cat-vat focus-visible:ring-offset-2">
-    <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="7.5" r="1.25" fill="currentColor" stroke="none"></circle><path d="M7.5 11.5h9"></path><path d="M12 11.5v4.5"></path><path d="M9.5 19l2.5-3 2.5 3"></path></svg>
-    <span class="font-body text-[10px] font-semibold leading-none tracking-tight whitespace-nowrap">অ্যাক্সেসিবিলিটি</span>
-  </button>
+  <!-- Floating Action Stack: Accessibility (48x48, Always Visible) above Back-to-Top (48x48, Scroll-Revealed) -->
+  <div class="fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex flex-col items-center gap-3 pointer-events-none">
+    <button id="a11y-toggle-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি" title="অ্যাক্সেসিবিলিটি" aria-expanded="false" aria-controls="a11y-sheet-m" class="pointer-events-auto w-12 h-12 rounded-xl nbr-a11y-fab inline-flex items-center justify-center transition-colors duration-200">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="14.5" cy="5.2" r="1.8" fill="currentColor" stroke="none"></circle>
+        <path d="M6.8 9.8 9.6 7.1l2.9 2.4-3.7 1.7"></path>
+        <path d="M10.5 11.8h5.2v5.4"></path>
+        <path d="M12.2 12v4.3"></path>
+        <path d="M6.6 13.8a4.2 4.2 0 1 0 4.6 4.7"></path>
+      </svg>
+    </button>
 
-  <!-- Floating Back to Top Button (Appears after scrolling) -->
-  <button id="floating-back-to-top-m" type="button" aria-label="উপরে যান" class="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 w-11 h-11 rounded-full nbr-primary-gradient text-on-primary shadow-[0_4px_14px_rgba(23,37,29,0.18)] inline-flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
-    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
-  </button>
+    <button id="floating-back-to-top-m" type="button" aria-label="উপরে যান" class="pointer-events-auto w-12 h-12 rounded-full nbr-btt-fab inline-flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+    </button>
+  </div>
 
   <script>
     (function () {
