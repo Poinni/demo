@@ -132,6 +132,76 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
+    html[data-high-contrast="true"] body {
+      background-color: #FFFFFF !important;
+      color: #0B140F !important;
+    }
+    html[data-high-contrast="true"] main,
+    html[data-high-contrast="true"] footer {
+      color: #0B140F !important;
+    }
+    html[data-high-contrast="true"] :is(.text-on-surface-variant, .text-on-light-green) {
+      color: #17251D !important;
+    }
+    html[data-high-contrast="true"] :is(.border-outline-variant) {
+      border-color: #66736A !important;
+    }
+    html[data-high-contrast="true"] :is(.text-primary) {
+      color: #066034 !important;
+    }
+    html[data-highlight-links="true"] main a,
+    html[data-highlight-links="true"] footer a {
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 3px !important;
+    }
+    .nbr-a11y-fab {
+      background-color: #2877A8;
+      color: #F4F7F8;
+      border: 1px solid #D5E2E9;
+      box-shadow: 0 4px 12px rgba(23, 37, 29, 0.12);
+    }
+    .nbr-a11y-fab:hover {
+      background-color: #236B97;
+    }
+    .nbr-a11y-fab:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(40, 119, 168, 0.3), 0 4px 12px rgba(23, 37, 29, 0.12);
+    }
+    .nbr-btt-fab {
+      background-color: #087F45;
+      color: #F4F7F8;
+      border: 1px solid #DCE4DF;
+      box-shadow: 0 4px 12px rgba(23, 37, 29, 0.14);
+    }
+    .nbr-btt-fab:hover {
+      background-color: #075C35;
+    }
+    .nbr-a11y-panel {
+      background-color: #F5F7F5;
+      border-color: #DCE4DF;
+      color: #26352D;
+    }
+    .nbr-a11y-panel-inner {
+      background-color: #FFFFFF;
+      border-color: #DCE4DF;
+      color: #26352D;
+    }
+    .nbr-a11y-text-main { color: #26352D; }
+    .nbr-a11y-text-muted { color: #68766D; }
+    .nbr-a11y-divider { border-color: #DCE4DF; }
+    #nbr-reading-guide-m {
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 36px;
+      pointer-events: none;
+      z-index: 45;
+      background: rgba(8, 127, 69, 0.08);
+      border-top: 1.5px solid rgba(8, 127, 69, 0.35);
+      border-bottom: 1.5px solid rgba(8, 127, 69, 0.35);
+      transform: translateY(-50%);
+    }
   </style>
 </head>
 <body id="top" class="bg-surface text-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -142,10 +212,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </a>
 
   <!-- Compact Mobile Header (Shared with Homepage Mobile) -->
-  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-40">
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-40 shadow-[0_1px_4px_rgba(23,37,29,0.04)]">
     <div class="bg-light-green text-on-surface border-b border-outline-variant px-3 py-1 flex items-center justify-between text-label-sm">
-      <span class="font-body">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
-      <a href="tel:09643717171" class="font-label inline-flex items-center gap-gutter-xs">
+      <span class="font-body font-medium">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <a href="tel:09643717171" class="font-label inline-flex items-center gap-gutter-xs text-primary font-semibold">
         <span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span>
         <span>09643717171</span>
       </a>
@@ -663,11 +733,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <h2 class="font-headline text-title-md font-bold text-dark-text">প্রয়োজনীয় সহায়তা</h2>
         <div class="grid grid-cols-2 gap-2 font-body text-label-md">
           <a href="tel:09643717171" class="min-h-11 px-3 py-2 rounded bg-light-green border border-primary/15 flex flex-col justify-center">
-            <span class="text-label-sm text-on-surface-variant">ই-রিটার্ন হটলাইন</span>
+            <span class="text-label-sm text-on-light-green">ই-রিটার্ন হটলাইন</span>
             <span class="font-mono font-bold text-primary tabular-nums">09643717171</span>
           </a>
           <a href="tel:16555" class="min-h-11 px-3 py-2 rounded bg-light-green border border-primary/15 flex flex-col justify-center">
-            <span class="text-label-sm text-on-surface-variant">ভ্যাট সহায়তা</span>
+            <span class="text-label-sm text-on-light-green">ভ্যাট সহায়তা</span>
             <span class="font-mono font-bold text-primary tabular-nums">16555</span>
           </a>
         </div>
@@ -706,7 +776,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <img src="data:image/png;base64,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" alt="গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের জাতীয় প্রতীক" class="w-8 h-8 object-contain shrink-0">
         <div class="flex flex-col min-w-0">
           <span class="font-headline text-title-md font-bold text-dark-text leading-snug">জাতীয় রাজস্ব বোর্ড (NBR), বাংলাদেশ</span>
-          <span class="font-body text-label-sm text-on-surface-variant leading-snug">অভ্যন্তরীণ সম্পদ বিভাগ, অর্থ মন্ত্রণালয়</span>
+          <span class="font-body text-label-sm text-on-light-green leading-snug">অভ্যন্তরীণ সম্পদ বিভাগ, অর্থ মন্ত্রণালয়</span>
         </div>
       </div>
 
@@ -731,16 +801,89 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
       </div>
 
-      <!-- Subtle Copyright & Back to Top -->
-      <div class="pt-2.5 border-t border-outline-variant/70 flex items-center justify-between gap-2 font-body text-label-sm text-on-surface-variant">
+      <!-- Subtle Copyright -->
+      <div class="pt-2.5 border-t border-outline-variant/70 font-body text-label-sm text-on-light-green">
         <p class="min-w-0 leading-snug">স্বত্ব © ২০১১-২০২৬ জাতীয় রাজস্ব বোর্ড (NBR), বাংলাদেশ</p>
-        <a href="#top" aria-label="উপরে যান" class="min-h-11 inline-flex items-center gap-1 text-on-surface-variant hover:text-primary font-medium shrink-0 px-1.5 rounded transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="whitespace-nowrap">উপরে যান</span>
-          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
-        </a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Accessibility Bottom Sheet -->
+  <div id="a11y-sheet-m" role="dialog" aria-modal="true" aria-label="অ্যাক্সেসিবিলিটি" hidden class="fixed inset-0 z-50 flex flex-col justify-end bg-dark-text/40">
+    <div class="nbr-a11y-panel border-t rounded-t-2xl shadow-[0_-8px_28px_rgba(23,37,29,0.16)] px-4 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] max-h-[707px] overflow-y-auto flex flex-col gap-3.5" data-stitch-vh="max-h-[707px]===max-h-[80vh]">
+      <div class="w-10 h-1 rounded-full bg-outline-variant mx-auto" aria-hidden="true"></div>
+
+      <div class="flex items-center justify-between gap-2 pb-2.5 border-b nbr-a11y-divider">
+        <div class="flex items-center gap-2">
+          <span class="w-8 h-8 rounded-lg bg-cat-vat/10 text-cat-vat inline-flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14.5" cy="5.2" r="1.8" fill="currentColor" stroke="none"></circle><path d="M6.8 9.8 9.6 7.1l2.9 2.4-3.7 1.7"></path><path d="M10.5 11.8h5.2v5.4"></path><path d="M12.2 12v4.3"></path><path d="M6.6 13.8a4.2 4.2 0 1 0 4.6 4.7"></path></svg>
+          </span>
+          <h2 class="font-headline text-title-md font-bold nbr-a11y-text-main leading-snug">অ্যাক্সেসিবিলিটি</h2>
+        </div>
+        <button id="a11y-close-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি প্যানেল বন্ধ করুন" class="w-11 h-11 inline-flex items-center justify-center rounded-lg nbr-a11y-text-muted hover:bg-surface-container-lowest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Group 1: Font Size Controls -->
+      <div class="flex flex-col gap-2">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-body text-label-md font-semibold nbr-a11y-text-main">লেখার আকার</span>
+          <span id="a11y-scale-badge-m" class="font-body text-label-sm font-semibold text-primary bg-light-green px-2.5 py-0.5 rounded-full">১০০% (স্বাভাবিক)</span>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <button id="a11y-font-dec-m" type="button" aria-label="লেখার আকার ছোট করুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-label text-label-lg font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A−</button>
+          <button id="a11y-font-inc-m" type="button" aria-label="লেখার আকার বড় করুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-label text-label-lg font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">A+</button>
+          <button id="a11y-font-reset-m" type="button" aria-label="স্বাভাবিক আকারে ফিরুন" class="min-h-11 px-3 rounded-lg border nbr-a11y-panel-inner hover:border-primary hover:text-primary font-body text-label-md font-semibold nbr-a11y-text-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">রিসেট</button>
+        </div>
+        <div class="grid grid-cols-3 gap-2 pt-0.5" role="group" aria-label="লেখার আকারের স্তর">
+          <button type="button" data-a11y-level-m="100" aria-pressed="true" class="a11y-level-pill-m min-h-10 rounded-md border border-primary bg-primary text-on-primary font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১০০%</button>
+          <button type="button" data-a11y-level-m="110" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border nbr-a11y-panel-inner nbr-a11y-text-muted font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১১০%</button>
+          <button type="button" data-a11y-level-m="120" aria-pressed="false" class="a11y-level-pill-m min-h-10 rounded-md border nbr-a11y-panel-inner nbr-a11y-text-muted font-body text-label-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">১২০%</button>
+        </div>
+      </div>
+
+      <!-- Group 2: Display & Reading Aids -->
+      <div class="pt-2.5 border-t nbr-a11y-divider flex flex-col gap-2">
+        <span class="font-body text-label-md font-semibold nbr-a11y-text-main">প্রদর্শন ও পাঠ সহায়তা</span>
+
+        <button id="a11y-contrast-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">উচ্চ বৈসাদৃশ্য (High Contrast)</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+
+        <button id="a11y-links-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">লিংক হাইলাইট</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+
+        <button id="a11y-guide-toggle-m" type="button" role="switch" aria-checked="false" class="w-full min-h-11 px-3 py-2 rounded-lg border nbr-a11y-panel-inner flex items-center justify-between gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="font-body text-body-sm font-medium nbr-a11y-text-main">পঠন সহায়িকা (Reading Guide)</span>
+          <span class="a11y-switch-track w-9 h-5 rounded-full bg-outline-variant p-0.5 flex items-center transition-colors"><span class="a11y-switch-thumb w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reading Guide Bar (Hidden until toggled) -->
+  <div id="nbr-reading-guide-m" hidden aria-hidden="true"></div>
+
+  <!-- Floating Action Stack: Accessibility (48x48, Always Visible) above Back-to-Top (48x48, Scroll-Revealed) -->
+  <div class="fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex flex-col items-center gap-3 pointer-events-none">
+    <button id="a11y-toggle-btn-m" type="button" aria-label="অ্যাক্সেসিবিলিটি" title="অ্যাক্সেসিবিলিটি" aria-expanded="false" aria-controls="a11y-sheet-m" class="pointer-events-auto w-12 h-12 rounded-xl nbr-a11y-fab inline-flex items-center justify-center transition-colors duration-200">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="14.5" cy="5.2" r="1.8" fill="currentColor" stroke="none"></circle>
+        <path d="M6.8 9.8 9.6 7.1l2.9 2.4-3.7 1.7"></path>
+        <path d="M10.5 11.8h5.2v5.4"></path>
+        <path d="M12.2 12v4.3"></path>
+        <path d="M6.6 13.8a4.2 4.2 0 1 0 4.6 4.7"></path>
+      </svg>
+    </button>
+
+    <button id="floating-back-to-top-m" type="button" aria-label="উপরে যান" title="উপরে যান" class="pointer-events-auto w-12 h-12 rounded-full nbr-btt-fab inline-flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+    </button>
+  </div>
 
   <script>
     (function () {
@@ -751,6 +894,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const open = btn.getAttribute('aria-expanded') === 'true';
           btn.setAttribute('aria-expanded', String(!open));
           drawer.hidden = open;
+        });
+        drawer.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            btn.setAttribute('aria-expanded', 'false');
+            drawer.hidden = true;
+          });
         });
       }
 
@@ -854,6 +1003,179 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
       if (resetBtn) resetBtn.addEventListener('click', resetAll);
       if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetAll);
+
+      // Mobile Accessibility Bottom Sheet, Content-Aware Font Scaling & Floating Back to Top
+      const toggleBtnM = document.getElementById('a11y-toggle-btn-m');
+      const sheetM = document.getElementById('a11y-sheet-m');
+      const closeBtnM = document.getElementById('a11y-close-btn-m');
+      const decBtnM = document.getElementById('a11y-font-dec-m');
+      const incBtnM = document.getElementById('a11y-font-inc-m');
+      const a11yResetBtnM = document.getElementById('a11y-font-reset-m');
+      const scaleBadgeM = document.getElementById('a11y-scale-badge-m');
+      const levelPillsM = Array.from(document.querySelectorAll('.a11y-level-pill-m'));
+      const contrastBtnM = document.getElementById('a11y-contrast-toggle-m');
+      const linksBtnM = document.getElementById('a11y-links-toggle-m');
+      const guideBtnM = document.getElementById('a11y-guide-toggle-m');
+      const readingGuideM = document.getElementById('nbr-reading-guide-m');
+      const backToTopM = document.getElementById('floating-back-to-top-m');
+
+      const levelsM = [100, 110, 120];
+      const levelLabelsM = { 100: '১০০% (স্বাভাবিক)', 110: '১১০% (মাঝারি)', 120: '১২০% (বড়)' };
+      let currentLevelM = 100;
+      let scalableElsM = null;
+
+      function getScalableElementsM() {
+        if (scalableElsM) return scalableElsM;
+        const candidates = Array.from(document.querySelectorAll('main h1, main h2, main h3, main h4, main p, main a, main button, main label, main input, main li, main span, footer p, footer a, footer span'));
+        scalableElsM = candidates.filter((el) => {
+          if (el.closest('#a11y-sheet-m, #floating-back-to-top-m, svg, .sr-only')) return false;
+          if (el.tagName === 'INPUT') return true;
+          return Array.from(el.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim().length > 0);
+        });
+        scalableElsM.forEach((el) => {
+          el.dataset.nbrBaseFs = parseFloat(getComputedStyle(el).fontSize) || 14;
+        });
+        return scalableElsM;
+      }
+
+      function applyTextScaleM(level) {
+        currentLevelM = level;
+        document.documentElement.dataset.textScale = String(level);
+        const factor = level / 100;
+        const els = getScalableElementsM();
+        els.forEach((el) => {
+          if (level === 100) {
+            el.style.removeProperty('font-size');
+          } else {
+            const base = parseFloat(el.dataset.nbrBaseFs);
+            if (base) el.style.fontSize = (base * factor).toFixed(2) + 'px';
+          }
+        });
+        if (scaleBadgeM) scaleBadgeM.textContent = levelLabelsM[level] || (level + '%');
+        levelPillsM.forEach((pill) => {
+          const active = Number(pill.dataset.a11yLevelM) === level;
+          pill.setAttribute('aria-pressed', String(active));
+          pill.classList.toggle('bg-primary', active);
+          pill.classList.toggle('text-on-primary', active);
+          pill.classList.toggle('border-primary', active);
+          pill.classList.toggle('bg-surface', !active);
+          pill.classList.toggle('text-on-surface-variant', !active);
+          pill.classList.toggle('border-outline-variant', !active);
+        });
+      }
+
+      function setSwitchStateM(btn, checked) {
+        if (!btn) return;
+        btn.setAttribute('aria-checked', String(checked));
+        const track = btn.querySelector('.a11y-switch-track');
+        const thumb = btn.querySelector('.a11y-switch-thumb');
+        if (track) {
+          track.classList.toggle('bg-primary', checked);
+          track.classList.toggle('bg-outline-variant', !checked);
+        }
+        if (thumb) {
+          thumb.classList.toggle('translate-x-4', checked);
+        }
+      }
+
+      function setSheetOpenM(open) {
+        if (!sheetM || !toggleBtnM) return;
+        sheetM.hidden = !open;
+        toggleBtnM.setAttribute('aria-expanded', String(open));
+        if (open && closeBtnM) closeBtnM.focus();
+      }
+
+      if (toggleBtnM && sheetM) {
+        toggleBtnM.addEventListener('click', () => setSheetOpenM(sheetM.hidden));
+        if (closeBtnM) {
+          closeBtnM.addEventListener('click', () => {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          });
+        }
+        sheetM.addEventListener('click', (e) => {
+          if (e.target === sheetM) {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !sheetM.hidden) {
+            setSheetOpenM(false);
+            toggleBtnM.focus();
+          }
+        });
+      }
+
+      if (decBtnM) {
+        decBtnM.addEventListener('click', () => {
+          const idx = levelsM.indexOf(currentLevelM);
+          if (idx > 0) applyTextScaleM(levelsM[idx - 1]);
+        });
+      }
+      if (incBtnM) {
+        incBtnM.addEventListener('click', () => {
+          const idx = levelsM.indexOf(currentLevelM);
+          if (idx < levelsM.length - 1) applyTextScaleM(levelsM[idx + 1]);
+        });
+      }
+      if (a11yResetBtnM) {
+        a11yResetBtnM.addEventListener('click', () => applyTextScaleM(100));
+      }
+      levelPillsM.forEach((pill) => {
+        pill.addEventListener('click', () => applyTextScaleM(Number(pill.dataset.a11yLevelM) || 100));
+      });
+
+      if (contrastBtnM) {
+        contrastBtnM.addEventListener('click', () => {
+          const next = document.documentElement.dataset.highContrast !== 'true';
+          document.documentElement.dataset.highContrast = String(next);
+          setSwitchStateM(contrastBtnM, next);
+        });
+      }
+
+      if (linksBtnM) {
+        linksBtnM.addEventListener('click', () => {
+          const next = document.documentElement.dataset.highlightLinks !== 'true';
+          document.documentElement.dataset.highlightLinks = String(next);
+          setSwitchStateM(linksBtnM, next);
+        });
+      }
+
+      let guideActiveM = false;
+      function moveGuideM(y) {
+        if (!guideActiveM || !readingGuideM) return;
+        readingGuideM.style.top = Math.max(20, Math.min(window.innerHeight - 20, y)) + 'px';
+      }
+      if (guideBtnM && readingGuideM) {
+        guideBtnM.addEventListener('click', () => {
+          guideActiveM = !guideActiveM;
+          readingGuideM.hidden = !guideActiveM;
+          setSwitchStateM(guideBtnM, guideActiveM);
+          if (guideActiveM) moveGuideM(window.innerHeight * 0.45);
+        });
+        window.addEventListener('touchstart', (e) => {
+          if (guideActiveM && e.touches[0]) moveGuideM(e.touches[0].clientY);
+        }, { passive: true });
+        window.addEventListener('touchmove', (e) => {
+          if (guideActiveM && e.touches[0]) moveGuideM(e.touches[0].clientY);
+        }, { passive: true });
+      }
+
+      if (backToTopM) {
+        const updateBackToTopM = () => {
+          const show = window.scrollY > 360;
+          backToTopM.classList.toggle('opacity-0', !show);
+          backToTopM.classList.toggle('pointer-events-none', !show);
+          backToTopM.classList.toggle('translate-y-3', !show);
+        };
+        window.addEventListener('scroll', updateBackToTopM, { passive: true });
+        updateBackToTopM();
+        backToTopM.addEventListener('click', () => {
+          const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+        });
+      }
     })();
   </script>
 
